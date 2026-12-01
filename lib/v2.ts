@@ -1119,6 +1119,19 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Step-by-step process for designing and ordering custom rhinestone transfers online — from uploading artwork and choosing SS size to a finished transfer ready to heat-press.",
   },
+  {
+    /* Long-tail: the comparison every garment maker runs before they
+     * brief a decoration supplier. Owns the "screen printing vs heat
+     * transfer" SERP family — a four-way comparison of screen printing,
+     * heat transfer, DTF and embroidery by order volume, unit cost,
+     * hand feel, detail, durability and lead time, closing with a
+     * decision guide and an FAQ block. */
+    slug: "screen-printing-vs-heat-transfer",
+    name: "Screen Printing vs Heat Transfer vs DTF vs Embroidery",
+    category: "Comparisons & Insights",
+    tagline:
+      "Screen printing, heat transfer, DTF or embroidery? Compare minimums, unit cost, hand feel, detail, durability and lead time — and see which method fits your order volume.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */

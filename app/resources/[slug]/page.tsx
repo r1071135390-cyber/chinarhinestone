@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { CtaBand } from "@/components/layout/CtaBand";
 import { RESOURCES, getResource, getRelatedProducts } from "@/lib/v2";
-import { buildArticleSchema } from "@/lib/seo";
+import { buildArticleSchema, buildFAQSchema } from "@/lib/seo";
 
 const SITE_URL = "https://chinarhinestone.com";
 
@@ -30,11 +30,28 @@ type Section = {
    * /heat-transfers/*.
    */
   links?: { label: string; href: string }[];
+  /**
+   * Optional comparison table. Rendered as a real <table> with a
+   * <caption> and scoped headers so the data stays readable by
+   * screen readers and can be picked up as structured comparison
+   * data by search engines.
+   */
+  table?: {
+    caption: string;
+    headers: string[];
+    rows: string[][];
+  };
 };
 
 type Article = {
   intro: string;
   sections: Section[];
+  /**
+   * Optional FAQ block. Rendered as <details> elements after the last
+   * section and emitted as FAQPage JSON-LD, which makes the article
+   * eligible for FAQ rich results.
+   */
+  faq?: { q: string; a: string }[];
 };
 
 /* ── Inline link rendering ──────────────────────────────────
@@ -794,6 +811,255 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  /* Long-tail: the decoration-method comparison every garment maker
+   * runs before briefing a supplier. Targets the "screen printing vs
+   * heat transfer" SERP family and pulls readers into the transfer
+   * product pages through contextual internal links. */
+  "screen-printing-vs-heat-transfer": {
+    intro:
+      "Every garment programme eventually asks the same question: should the logo go on by screen printing, heat transfer, DTF or embroidery? The answer is not a matter of taste — it is a function of order quantity, garment type, design detail, target hand feel and the wash performance you need to be able to sell. This comparison walks through all four methods the way we evaluate them on the factory floor, then helps you pick.",
+    sections: [
+      {
+        heading: "Why the Method Matters More Than the Artwork",
+        paragraphs: [
+          "The artwork can be identical across all four methods and the finished garment can still change price by a factor of two. What actually changes is the process. Screen printing pushes ink through a mesh onto the fabric. A heat transfer applies a decoration that was manufactured in advance, using heat and pressure. DTF prints a full-colour image onto a film that is then powdered, cured and pressed. Embroidery stitches thread into a digitised design. Each process carries its own setup cost, its own minimum order quantity, its own colour limits — and its own failure modes, which is what ends up in your returns inbox.",
+          "Buyers who quote all four methods against the same garment specification make better decisions, because they compare landed cost at their own volume instead of the unit price printed on a supplier's rate card. A method that looks expensive per piece at 50 units can be cheaper than screen printing at 200, simply because the screen setup is amortised over fewer garments.",
+        ],
+      },
+      {
+        heading: "Screen Printing: Lowest Unit Cost, Highest Setup Cost",
+        paragraphs: [
+          "Screen printing pushes ink through a fine mesh onto the garment, one colour per screen. It is the classic decoration method for high-volume runs of simple logos, and it still delivers the lowest cost per garment once the setup has been paid off.",
+          "The trade-off is everything that happens before the first garment: artwork separation into spot colours, screen preparation, one screen per colour per design, and a setup charge that is frequently larger than the unit cost of the first fifty pieces. Colour count is the main cost driver — every additional spot colour adds a screen, a setup fee and another pass through the dryer.",
+        ],
+        bullets: [
+          "Best economics from roughly 300 pieces of the same design, and better still from 1,000+",
+          "One to six spot colours per garment; gradients and photographic imagery are not practical",
+          "Ink sits on top of the fabric, so on heavy knits the hand feel reads noticeably stiff",
+          "Expect 7–14 days of production after the screens are approved, plus screen preparation on the first run",
+          "A separate base garment is needed for every colour — the print is per colourway",
+        ],
+      },
+      {
+        heading: "Heat Transfers: Low Minimums and Effects Nothing Else Reaches",
+        paragraphs: [
+          "A heat transfer is a decoration built in advance on a carrier film and applied to the garment with a heat press. The decoration layer — silicone, PU, reflective film, rhinestone, flock, glitter — is manufactured once and then pressed onto the garment at the sewing line.",
+          "Two things separate this method from the other three. First, there is no setup cost tied to colour count: a single transfer can carry a full-colour design. Second, the effect itself is the product. A soft-touch silicone badge, a reflective safety strip and a rhinestone crest cannot be produced by screen printing, DTF or embroidery at all — they only exist as transfers.",
+        ],
+        bullets: [
+          "Minimums as low as 50 pieces, and repeat designs cost nothing extra to re-produce",
+          "Full colour, gradients and photographic elements are all possible",
+          "The only method that delivers silicone, PU, reflective, flock, glitter and rhinestone effects",
+          "Hand feel varies by material — soft-touch silicone is among the softest decorations available",
+          "Needs a heat press and the correct temperature, time and pressure for each material",
+        ],
+        links: [
+          { label: "Silicone heat transfers", href: "/heat-transfers/silicone-heat-transfers" },
+          { label: "PU heat transfers", href: "/heat-transfers/pu-heat-transfers" },
+          { label: "Reflective heat transfers", href: "/heat-transfers/reflective-heat-transfers" },
+          { label: "Rhinestone heat transfers", href: "/heat-transfers/rhinestone-heat-transfers" },
+          { label: "Flock heat transfers", href: "/heat-transfers/flock-heat-transfers" },
+        ],
+      },
+      {
+        heading: "DTF (Direct-to-Film): Full-Colour Detail With No Minimum",
+        paragraphs: [
+          "DTF prints a full-colour image onto a transfer film, coats that film with a powdered adhesive, cures it and presses it onto the garment. Because the artwork is a digital print, there is no screen separation and no minimum order quantity.",
+          "It is the fastest route from a photographic or highly detailed design into production, and it scales all the way down to a single piece. The trade-offs are a thin, film-like hand feel and the need for a heat press to achieve a reliable bond — it is not a cold-press vinyl substitute.",
+        ],
+        bullets: [
+          "No minimum order — a single piece is commercially viable",
+          "The best photographic and highly detailed reproduction of the four methods",
+          "Thinner and more film-like in the hand than screen printing or embroidery",
+          "Typically the fastest turnaround of the four — 3–5 days is common",
+          "Needs a heat press for a dependable bond; 100% cotton gives the best result",
+        ],
+        links: [
+          { label: "DTF heat transfers", href: "/heat-transfers/dtf-heat-transfers" },
+        ],
+      },
+      {
+        heading: "Embroidery: Premium Perception, Premium Price",
+        paragraphs: [
+          "Embroidery stitches coloured thread into a digitised design on a backing, then cuts the excess away. It is the most premium-looking decoration of the four and the only one that keeps its appearance when worn as an outer layer — which is why it is still the default for caps, polos and outerwear.",
+          "The cost structure is the opposite of screen printing. Digitising and machine setup are small and quick, but every garment consumes thread and machine time, so the unit cost stays high at any volume. Embroidery also cannot reproduce photography or smooth gradients, and the colour range is limited to the threads loaded on the machine.",
+        ],
+        bullets: [
+          "Best perceived quality on caps, polos, outerwear and corporate headwear",
+          "Normally the highest unit cost of the four methods",
+          "Colour range limited to the threads on the machine — usually 12–15 per design",
+          "No photographic images, and very fine detail in the source artwork is lost in the stitch grid",
+          "Allow 10–15 days of production after the design has been digitised",
+        ],
+      },
+      {
+        heading: "Side-by-Side Comparison",
+        paragraphs: [
+          "The table below is the working comparison we use when a customer asks us to recommend a method. The two rows that most often change the decision are minimum order quantity and colour capability — everything else can be negotiated, those two cannot.",
+        ],
+        table: {
+          caption:
+            "Screen printing, heat transfer, DTF and embroidery compared by order size, cost, appearance and production",
+          headers: [
+            "Factor",
+            "Screen Printing",
+            "Heat Transfer",
+            "DTF",
+            "Embroidery",
+          ],
+          rows: [
+            [
+              "Typical minimum order",
+              "300–1,000+ pieces",
+              "50 pieces",
+              "1 piece",
+              "50–100 pieces",
+            ],
+            [
+              "Setup cost",
+              "One screen per colour per design",
+              "None",
+              "None",
+              "Digitising per design",
+            ],
+            [
+              "Colour capability",
+              "1–6 spot colours",
+              "Full colour",
+              "Full colour",
+              "12–15 thread colours",
+            ],
+            ["Photographic images", "Not practical", "Yes", "Best of the four", "No"],
+            [
+              "Hand feel",
+              "Flat and ink-like",
+              "Soft, glossy or textured",
+              "Thin, film-like",
+              "Textured, stitched",
+            ],
+            [
+              "Special effects",
+              "Very limited",
+              "Silicone, reflective, flock, glitter, rhinestone, 3D",
+              "None",
+              "None",
+            ],
+            ["Wash durability", "Very good", "Good — varies by material", "Very good", "Excellent"],
+            [
+              "Production lead time",
+              "7–14 days",
+              "7–12 days",
+              "3–5 days",
+              "10–15 days",
+            ],
+            [
+              "Cost to reuse one design on a second garment colour",
+              "New screen per colour",
+              "New transfer per colour",
+              "New print per colour",
+              "New stitch-out per colour",
+            ],
+            [
+              "Best fit",
+              "Large runs, simple logos",
+              "Low volume, special effects",
+              "Fast full-colour detail",
+              "Caps, polos, outerwear",
+            ],
+          ],
+        },
+      },
+      {
+        heading: "Where the Cost Break-Even Sits",
+        paragraphs: [
+          "The practical rule of thumb: screen printing wins on unit cost once a design clears roughly 300 pieces. DTF and embroidery stay flat because they carry almost no setup. Heat transfer sits between the two — cheap per piece, no screen charge, and it only carries the per-unit decoration cost.",
+          "Two things the rule of thumb does not capture. A second colour on a screen-printed design adds a screen and another pass, which pushes the break-even point further out. And a heat transfer often costs more per piece than a screen print while replacing a two-step operation — some buyers replace a printed label plus a separately applied badge with a single transfer.",
+        ],
+        image: {
+          src: "/resources/branding-methods-panel.jpg",
+          alt: "Four fabric swatches side by side on a white table: unprinted plain cotton, a flat matte navy screen-printed circle, a glossy clear soft-touch silicone transfer, and a raised white embroidered patch showing the different surface texture of each decoration method",
+          caption:
+            "Surface finish is the fastest way to tell the methods apart on a finished garment — flat ink, soft film, gloss and stitched thread each read differently.",
+        },
+      },
+      {
+        heading: "How to Choose: A Decision Guide",
+        bullets: [
+          "You need 500+ pieces of the same simple logo and want the lowest possible unit cost — screen printing",
+          "You need fewer than 300 pieces, or you need a special effect such as soft touch, reflective, glitter, flock, rhinestone or 3D — [heat transfer](/heat-transfers/3d-raised-heat-transfers)",
+          "You need a photograph, a gradient or fine colour detail and you need it quickly — [DTF](/heat-transfers/dtf-heat-transfers)",
+          "You are decorating caps, polos or outerwear, or anything worn as a layer — embroidery",
+          "You are running a mixed range with a different design per colourway — DTF or heat transfer, because both scale down without new setup charges",
+          "You are still deciding — send the garment specification and the artwork and ask for a sample on the real fabric; a five-piece sample costs less than a single re-run of a bulk order",
+        ],
+        links: [
+          { label: "Fabric compatibility guide", href: "/resources/fabric-compatibility" },
+          { label: "Heat press temperature chart", href: "/resources/heat-press-temperature-chart" },
+          { label: "Heat transfer durability", href: "/resources/heat-transfer-durability" },
+          { label: "Best heat transfers for sportswear", href: "/resources/best-heat-transfers-for-sportswear" },
+        ],
+      },
+      {
+        heading: "What to Check When You Approve the Sample",
+        bullets: [
+          "Colour against the approved artwork — screen print ink on fabric reads differently from a digital proof",
+          "Hand feel on the inside of the garment, not only on the face",
+          "Edge and registration quality — the decoration should sit inside the placement mark with no overrun or bleed",
+          "Wash performance on the actual fabric, because the decoration and the substrate have to be tested together",
+          "Placement on the body rather than laid flat, which is where sit and scale problems show up",
+          "Stretch behaviour if the placement sits on an elasticated or stretch panel",
+        ],
+      },
+      {
+        heading: "Using More Than One Method on the Same Range",
+        paragraphs: [
+          "Most professional ranges do not pick a single method. A typical programme screen prints the large body graphics, applies transfers for badges and effects, uses DTF for the photographic panels and embroiders the caps. Each method goes where it is strongest, and the unit cost of the range stays under control because each decoration carries only the setup it actually needs.",
+          "This is also the pattern that makes sourcing easier to plan. The transfer-based parts can be produced in one batch and applied at the sewing line, while the screen-printed parts are booked against the same production window instead of running as a separate job.",
+        ],
+      },
+      {
+        heading: "Where to Start",
+        bullets: [
+          "Send the artwork file and the garment specification on our [quote request](/get-a-quote) — we quote the method, not just the price",
+          "Check what your substrate will take before you sample: see [fabric compatibility](/resources/fabric-compatibility)",
+          "Get the application settings right for your material: see the [heat press temperature and time chart](/resources/heat-press-temperature-chart)",
+          "Preparing artwork for production? Read the [artwork guidelines](/resources/artwork-guidelines)",
+          "Comparing suppliers as well as methods? See [sourcing custom heat transfers from China](/resources/sourcing-custom-heat-transfers-from-china)",
+        ],
+        links: [
+          { label: "Get a quote", href: "/get-a-quote" },
+          { label: "Free design tool", href: "/designer.html" },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Which decoration method is cheapest for a 500-piece order?",
+        a: "For 500 identical pieces of a simple one-to-three-colour logo, screen printing is normally the cheapest per garment once the screens are paid off. Below roughly 300 pieces the screen setup usually pushes DTF or a heat transfer ahead on total cost — and if the design needs a special effect, transfers win outright because screen printing cannot produce that effect at all.",
+      },
+      {
+        q: "What is the minimum order quantity for custom heat transfers?",
+        a: "We produce custom heat transfers from 50 pieces per design. Repeat designs are re-produced with no additional tooling cost, so the second and third runs of the same artwork are priced on the decoration only.",
+      },
+      {
+        q: "Can heat transfers be applied to any fabric?",
+        a: "No. Cotton, polyester, nylon and blends all take transfers, but the adhesive grade and the press settings differ by fabric, and heavily coated or heavily elasticated surfaces need a test first. Check fabric compatibility before sampling on a new substrate, and use the heat press temperature chart for the correct settings.",
+      },
+      {
+        q: "Is DTF as durable as screen printing?",
+        a: "For garments that stay on the body, both hold up well — DTF generally survives more wash cycles than a printed graphic of comparable thickness because the decoration is bonded under a protective film. Neither matches embroidery for abrasion resistance on outerwear, which is why outerwear programmes still usually end with embroidery.",
+      },
+      {
+        q: "Can I mix screen printing and heat transfers in one order?",
+        a: "Yes, and it is common. Screen print the large graphics, apply transfers for badges and effects, and use DTF or embroidery where the design demands it. Send the artwork broken down by method and we will quote it as one production plan.",
+      },
+      {
+        q: "How do I know which method my design needs?",
+        a: "Send the artwork file and the garment specification. If the design is a photograph or has smooth gradients, it is DTF. If it is a flat logo with up to six spot colours and the run is large, it is screen printing. If it needs shine, texture, reflectivity or stones, it is a heat transfer.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -852,12 +1118,28 @@ export async function generateMetadata({
                 "custom rhinestone transfer workflow",
                 "rhinestone transfer manufacturer China",
               ]
-            : [
-                `${resource.name.toLowerCase()}`,
-                "custom heat transfer guide",
-                "garment decoration guide",
-                "China heat transfer manufacturer",
-              ],
+            : resource.slug === "screen-printing-vs-heat-transfer"
+              ? [
+                  "screen printing vs heat transfer",
+                  "screen print vs heat transfer",
+                  "heat transfer vs screen printing",
+                  "dtf vs heat transfer vs screen printing",
+                  "embroidery vs screen printing",
+                  "screen printing vs embroidery",
+                  "which printing method is best for garments",
+                  "cheapest way to print logos on shirts",
+                  "screen printing minimum order quantity",
+                  "heat transfer vs embroidery for hats",
+                  "dtf transfers vs screen printing",
+                  "garment decoration method comparison",
+                  "custom heat transfer manufacturer China",
+                ]
+              : [
+                  `${resource.name.toLowerCase()}`,
+                  "custom heat transfer guide",
+                  "garment decoration guide",
+                  "China heat transfer manufacturer",
+                ],
     alternates: {
       canonical: `/resources/${resource.slug}`,
     },
@@ -904,6 +1186,21 @@ export async function generateMetadata({
                     width: 1280,
                     height: 720,
                     alt: "Custom heart-shaped rhinestone transfer being lifted from a black fabric swatch on a white worktable, with scattered SS10 and SS16 clear crystal rhinestones and a stainless steel ruler for scale",
+                },
+              ],
+            }
+          : resource.slug === "screen-printing-vs-heat-transfer"
+            ? {
+                type: "article",
+                title: resource.name,
+                description: resource.tagline,
+                url: `${SITE_URL}/resources/${resource.slug}`,
+                images: [
+                  {
+                    url: `${SITE_URL}/resources/branding-methods-cover.jpg`,
+                    width: 2560,
+                    height: 1440,
+                    alt: "Four folded garments laid flat side by side showing four branding methods: a flat screen-printed logo on a cream t-shirt, a glossy raised silicone badge on a black t-shirt, a full-colour photographic DTF print on a white t-shirt, and an embroidered crest on a grey polo shirt",
                   },
                 ],
               }
@@ -942,20 +1239,26 @@ export default async function ResourcePage({
           ? "/resources/rhinestone-sizes-cover.jpg"
           : resource.slug === "how-to-make-custom-rhinestone-transfers"
             ? "/resources/custom-rhinestone-cover.jpg"
-            : undefined,
+            : resource.slug === "screen-printing-vs-heat-transfer"
+              ? "/resources/branding-methods-cover.jpg"
+              : undefined,
     authorName: "ChinaRhinestone Production Team",
     datePublished:
       resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"
         : resource.slug === "how-to-make-custom-rhinestone-transfers"
           ? "2026-10-20"
-          : "2026-09-23",
+          : resource.slug === "screen-printing-vs-heat-transfer"
+            ? "2026-12-01"
+            : "2026-09-23",
     dateModified:
       resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"
         : resource.slug === "how-to-make-custom-rhinestone-transfers"
           ? "2026-10-20"
-          : "2026-09-23",
+          : resource.slug === "screen-printing-vs-heat-transfer"
+            ? "2026-12-01"
+            : "2026-09-23",
   });
 
   const breadcrumbSchema = {
@@ -968,6 +1271,10 @@ export default async function ResourcePage({
     ],
   };
 
+  /* FAQPage structured data — only emitted when the article actually
+   * ships a FAQ block, so the markup always matches the visible copy. */
+  const faqSchema = article?.faq?.length ? buildFAQSchema(article.faq) : null;
+
   return (
     <div className="bg-white">
       <script
@@ -978,6 +1285,12 @@ export default async function ResourcePage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <PageHero
         eyebrow={resource.category}
         title={resource.name}
@@ -1041,6 +1354,57 @@ export default async function ResourcePage({
                           ))}
                         </ul>
                       )}
+                      {s.table && (
+                        <div className="mt-6 overflow-x-auto">
+                          <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+                            <caption className="mb-3 text-left text-xs font-bold uppercase tracking-[0.15em] text-slate-500">
+                              {s.table.caption}
+                            </caption>
+                            <thead>
+                              <tr className="border-b-2 border-slate-300">
+                                {s.table.headers.map((h, hi) => (
+                                  <th
+                                    key={h}
+                                    scope="col"
+                                    className={`py-3 pr-4 align-bottom font-black tracking-tight text-slate-900 ${
+                                      hi === 0 ? "w-[26%]" : "w-[18.5%]"
+                                    }`}
+                                  >
+                                    {h}
+                                  </th>
+                                ))}
+                              </tr>
+                            </thead>
+                            <tbody>
+                              {s.table.rows.map((row) => (
+                                <tr
+                                  key={row[0]}
+                                  className="border-b border-slate-200 align-top even:bg-slate-50/60"
+                                >
+                                  {row.map((cell, ci) =>
+                                    ci === 0 ? (
+                                      <th
+                                        key={cell}
+                                        scope="row"
+                                        className="py-3 pr-4 text-left font-bold text-slate-900"
+                                      >
+                                        <RichText text={cell} />
+                                      </th>
+                                    ) : (
+                                      <td
+                                        key={cell}
+                                        className="py-3 pr-4 leading-relaxed text-slate-600"
+                                      >
+                                        <RichText text={cell} />
+                                      </td>
+                                    )
+                                  )}
+                                </tr>
+                              ))}
+                            </tbody>
+                          </table>
+                        </div>
+                      )}
                       {s.links && s.links.length > 0 && (
                         <div className="mt-6 flex flex-wrap items-center gap-2">
                           <span className="mr-1 text-xs font-bold uppercase tracking-[0.15em] text-slate-400">
@@ -1061,6 +1425,28 @@ export default async function ResourcePage({
                     </div>
                   ))}
                 </div>
+                {article.faq && article.faq.length > 0 && (
+                  <section className="mt-14 border-t border-slate-200 pt-10">
+                    <h2 className="text-xl font-black tracking-tight text-slate-900 sm:text-2xl">
+                      Frequently Asked Questions
+                    </h2>
+                    <div className="mt-6 divide-y divide-slate-200 rounded-xl border border-slate-200">
+                      {article.faq.map((f) => (
+                        <details key={f.q} className="group px-5 py-4">
+                          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-base font-bold text-slate-900 [&::-webkit-details-marker]:hidden">
+                            {f.q}
+                            <span className="shrink-0 text-xl font-light text-blue-700 transition group-open:rotate-45">
+                              +
+                            </span>
+                          </summary>
+                          <div className="mt-3 text-sm leading-relaxed text-slate-600">
+                            <RichText text={f.a} />
+                          </div>
+                        </details>
+                      ))}
+                    </div>
+                  </section>
+                )}
               </>
             ) : (
               <p className="text-lg leading-relaxed text-slate-600">{resource.tagline}</p>

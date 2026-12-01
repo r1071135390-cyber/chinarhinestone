@@ -47,7 +47,12 @@ const RESOURCE_GROUPS = [
   },
   {
     label: "Comparisons & Insights",
-    slugs: ["silicone-vs-pu", "best-heat-transfers-for-sportswear", "heat-transfer-durability"],
+    slugs: [
+      "silicone-vs-pu",
+      "best-heat-transfers-for-sportswear",
+      "heat-transfer-durability",
+      "screen-printing-vs-heat-transfer",
+    ],
   },
 ];
 
