@@ -4,6 +4,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFab } from "@/components/layout/WhatsAppFab";
 import { MobileBottomNav } from "@/components/layout/MobileBottomNav";
+import { Analytics } from "@/components/Analytics";
 import {
   SITE_URL,
   buildOrganizationSchema,
@@ -149,6 +150,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
+        <Analytics />
         <Header />
         <main id="main-content">{children}</main>
         <Footer />
