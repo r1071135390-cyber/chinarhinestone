@@ -11,12 +11,12 @@
  * Money: the DB stores cents. Per-currency totals stay in the PI's own
  * currency; the "USD Equivalent" headline converts with a fixed rate table.
  *
- * Auth: none — see /api/pi/create for why a shared-secret header is not
- * real protection here.
+ * Auth: requires Authorization: Bearer <ADMIN_TOKEN> (see _lib/admin-guard.ts).
  */
 
 import { getSupabase, isPiStoreConfigured, piStoreEnvDiagnostic, type Env } from "../../_lib/supabase";
 import { jsonResponse } from "../../_lib/cors";
+import { requireAdmin } from "../../_lib/admin-guard";
 import { PagesFunction } from "../../_lib/pages-function";
 
 const ROW_LIMIT = 500;
@@ -71,6 +71,9 @@ function isMissingColumn(code?: string, message?: string): boolean {
 export const onRequestGet: PagesFunction<Env> = async (context) => {
   const env = context.env;
   const siteSlug = env.SITE_SLUG ?? "chinarhinestone";
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   if (!isPiStoreConfigured(env)) {
     return jsonResponse(

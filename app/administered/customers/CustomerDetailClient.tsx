@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { AlertCircle, FileText, Pencil } from "lucide-react";
-import { OWNER_PASSWORD } from "@/lib/admin-auth";
+import { adminFetch } from "@/lib/admin-fetch";
 import CustomerEditDialog, {
   type CustomerEditable,
 } from "@/components/admin/CustomerEditDialog";
@@ -38,9 +38,8 @@ export default function CustomerDetailClient({ customerId }: { customerId: strin
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch(`/api/admin/customers/${customerId}`, {
+      const res = await adminFetch(`/api/admin/customers/${customerId}`, {
         cache: "no-store",
-        headers: { "X-Admin-Token": OWNER_PASSWORD },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const json = (await res.json()) as { ok: boolean; customer?: CustomerDetail };

@@ -4,6 +4,7 @@ import { useState, useEffect, useMemo, useRef } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Save, ExternalLink, RefreshCw, Check, Copy, Eye, AlertTriangle, Lock } from "lucide-react";
+import { adminFetch } from "@/lib/admin-fetch";
 
 // ─── Bank accounts ───────────────────────────────────────────────────────────
 // Single source of truth lives in @/lib/bank-accounts (the real factory
@@ -75,7 +76,7 @@ export default function EditPIPage() {
     let cancelled = false;
     (async () => {
       try {
-        const res = await fetch(`/api/admin/pi/${encodeURIComponent(piNumberParam)}`, { cache: "no-store" });
+        const res = await adminFetch(`/api/admin/pi/${encodeURIComponent(piNumberParam)}`, { cache: "no-store" });
         if (!res.ok) {
           if (res.status === 404) {
             setNotFound(true);
@@ -224,7 +225,7 @@ export default function EditPIPage() {
 
     setSaving(true);
     try {
-      const res = await fetch("/api/pi/update", {
+      const res = await adminFetch("/api/pi/update", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

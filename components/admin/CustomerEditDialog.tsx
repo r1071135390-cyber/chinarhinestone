@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { RefreshCw, Pencil, X } from "lucide-react";
+import { adminFetch } from "@/lib/admin-fetch";
 
 /**
  * Edit control for a customer.
@@ -54,7 +55,7 @@ export default function CustomerEditDialog({
     setSaving(true);
     setError(null);
     try {
-      const res = await fetch("/api/admin/customers/update", {
+      const res = await adminFetch("/api/admin/customers/update", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

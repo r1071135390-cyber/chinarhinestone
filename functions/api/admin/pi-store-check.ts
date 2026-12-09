@@ -20,6 +20,7 @@
 import { getSupabase, getBankSupabase, isBankSupabaseConfigured, isPiStoreConfigured, DEFAULT_SITE_SLUG, type Env } from "../../_lib/supabase";
 import { formatPiNumber } from "../../_lib/pi-number";
 import { jsonResponse } from "../../_lib/cors";
+import { requireAdmin } from "../../_lib/admin-guard";
 import { PagesFunction } from "../../_lib/pages-function";
 import type { SupabaseClient } from "@supabase/supabase-js";
 
@@ -398,6 +399,10 @@ async function probeBankProforma(
 
 export const onRequestGet: PagesFunction<Env> = async (context) => {
   const env = context.env;
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
+
   const mainConfigured = isPiStoreConfigured(env);
   const bankConfigured = isBankSupabaseConfigured(env);
 

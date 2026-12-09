@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { RefreshCw, Trash2, X, AlertTriangle, Lock } from "lucide-react";
+import { adminFetch } from "@/lib/admin-fetch";
 
 /**
  * Delete control for the admin PI lists.
@@ -59,7 +60,7 @@ export default function DeleteControl({
     setDeleting(true);
     setError(null);
     try {
-      const res = await fetch("/api/pi/delete", {
+      const res = await adminFetch("/api/pi/delete", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ piNumber }),

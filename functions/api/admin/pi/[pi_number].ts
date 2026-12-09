@@ -19,6 +19,7 @@
 
 import { getSupabase, isPiStoreConfigured, piStoreEnvDiagnostic, type Env } from "../../../_lib/supabase";
 import { jsonResponse } from "../../../_lib/cors";
+import { requireAdmin } from "../../../_lib/admin-guard";
 import { PagesFunction } from "../../../_lib/pages-function";
 
 interface PiRow {
@@ -93,6 +94,9 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const env = context.env;
   const siteSlug = env.SITE_SLUG ?? "chinarhinestone";
   const piNumber = String(context.params.pi_number ?? "").trim();
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   if (!piNumber) {
     return jsonResponse({ error: "Missing pi_number" }, { status: 400, request: context.request, env });

@@ -24,13 +24,13 @@
  *      never arrived, so the invoice still says "sent" and the ledger is
  *      empty. Stripe is the source of truth for its own payments.
  *
- * Auth: none — see /api/pi/create for why a shared-secret header is not
- * real protection here. The admin UI is password-gated and asks the owner
- * to type the PI number before deleting.
+ * Auth: requires Authorization: Bearer <ADMIN_TOKEN> (see _lib/admin-guard.ts).
+ * The owner also has to type the PI number before deleting.
  */
 
 import { getSupabase, isPiStoreConfigured, piStoreEnvDiagnostic, type Env } from "../../_lib/supabase";
 import { jsonResponse } from "../../_lib/cors";
+import { requireAdmin } from "../../_lib/admin-guard";
 import { getStripe } from "../../_lib/stripe";
 import { PagesFunction } from "../../_lib/pages-function";
 
@@ -53,6 +53,9 @@ function isMissingColumn(code?: string, message?: string): boolean {
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   const env = context.env;
   const siteSlug = env.SITE_SLUG ?? "chinarhinestone";
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   if (!isPiStoreConfigured(env)) {
     return jsonResponse(

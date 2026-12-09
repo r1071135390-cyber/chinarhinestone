@@ -12,6 +12,7 @@
 
 import { getBankSupabase, getSupabase, isBankSupabaseConfigured, DEFAULT_MAIN_SUPABASE_URL, DEFAULT_SITE_SLUG, type Env } from "../../_lib/supabase";
 import { jsonResponse } from "../../_lib/cors";
+import { requireAdmin } from "../../_lib/admin-guard";
 import { PagesFunction } from "../../_lib/pages-function";
 
 interface BankAccountRow {
@@ -44,6 +45,9 @@ const BANK_SOURCE_SITE = "sublimapparel";
 
 export const onRequestGet: PagesFunction<Env> = async (context) => {
   const env = context.env;
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   // Diagnostic — exposes which env vars are set so we can tell from the
   // JSON response whether missing config is the cause of any 500.
@@ -129,6 +133,8 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
  */
 export const onRequestPut: PagesFunction<Env> = async (context) => {
   const env = context.env;
+  const guard = requireAdmin(context);
+  if (guard) return guard;
   return jsonResponse(
     {
       error: "Read-only",

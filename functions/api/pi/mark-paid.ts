@@ -22,13 +22,13 @@
  * warning; a manual bank-transfer confirmation must not add a fake Stripe
  * row or every manually-paid invoice would look like a card payment.
  *
- * Auth: none — see /api/pi/create for why a shared-secret header is not
- * real protection here. The admin UI is password-gated and asks the owner
- * to type the PI number before the state change is applied.
+ * Auth: requires Authorization: Bearer <ADMIN_TOKEN> (see _lib/admin-guard.ts).
+ * The owner also has to type the PI number before the state change is applied.
  */
 
 import { getSupabase, isPiStoreConfigured, piStoreEnvDiagnostic, type Env } from "../../_lib/supabase";
 import { jsonResponse } from "../../_lib/cors";
+import { requireAdmin } from "../../_lib/admin-guard";
 import { PagesFunction } from "../../_lib/pages-function";
 
 interface MarkPaidBody {
@@ -46,6 +46,9 @@ const ALLOWED_PAYMENT_METHODS = ["bank_transfer", "stripe", "manual"];
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   const env = context.env;
   const siteSlug = env.SITE_SLUG ?? "chinarhinestone";
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   if (!isPiStoreConfigured(env)) {
     return jsonResponse(

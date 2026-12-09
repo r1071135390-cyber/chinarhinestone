@@ -3,7 +3,7 @@
 import { Fragment, useCallback, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Users, Search, FileText, Pencil, Eye, RefreshCw, ChevronDown } from "lucide-react";
-import { OWNER_PASSWORD } from "@/lib/admin-auth";
+import { adminFetch } from "@/lib/admin-fetch";
 import CustomerEditDialog, {
   type CustomerEditable,
 } from "@/components/admin/CustomerEditDialog";
@@ -49,9 +49,8 @@ export default function CustomersClient() {
     try {
       const params = new URLSearchParams();
       if (search.trim()) params.set("search", search.trim());
-      const res = await fetch(`/api/admin/customers/list?${params}`, {
+      const res = await adminFetch(`/api/admin/customers/list?${params}`, {
         cache: "no-store",
-        headers: { "X-Admin-Token": OWNER_PASSWORD },
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = (await res.json()) as { ok: boolean; customers?: CustomerSummary[] };
@@ -84,9 +83,8 @@ export default function CustomersClient() {
       setPiLoading(customerId);
       setPiError((prev) => ({ ...prev, [customerId]: "" }));
       try {
-        const res = await fetch(`/api/admin/customers/${encodeURIComponent(customerId)}`, {
+        const res = await adminFetch(`/api/admin/customers/${encodeURIComponent(customerId)}`, {
           cache: "no-store",
-          headers: { "X-Admin-Token": OWNER_PASSWORD },
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = (await res.json()) as {

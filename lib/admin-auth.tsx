@@ -2,20 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { Lock } from "lucide-react";
+import { clearAdminToken, getAdminToken, setAdminToken } from "@/lib/admin-fetch";
 
-// Read from env var so the password can be rotated without rebuilding.
-// Falls back to a hardcoded default so dev mode works without env vars.
-//
-// The variable name is intentionally NOT `NEXT_PUBLIC_ADMIN_TOKEN`: a stale
-// value for that name left in the Cloudflare dashboard keeps overriding the
-// password below at build time (Next.js inlines NEXT_PUBLIC_* into the client
-// bundle), so a code change to the fallback never reached production.
-// `NEXT_PUBLIC_OWNER_PASSWORD` is the only variable that can override it.
-//
-// NOTE: This is bundled into the client JS — anyone can read it via F12.
-// For admin gating, this is acceptable; real auth requires server-side checks.
-export const OWNER_PASSWORD =
-  process.env.NEXT_PUBLIC_OWNER_PASSWORD || "HOMEdorm521!!!";
+// The owner password is never part of the bundle. It is checked server-side
+// by POST /api/admin/verify, which returns the ADMIN_TOKEN only on a match;
+// that token is what authenticates the admin API calls.
 
 const SESSION_KEY = "pi_admin_session";
 
@@ -26,6 +17,7 @@ function isUnlocked() {
 
 function lock() {
   sessionStorage.removeItem(SESSION_KEY);
+  clearAdminToken();
 }
 
 function unlock() {
@@ -36,12 +28,88 @@ export function AdminGuard({ children }: { children: React.ReactNode }) {
   const [unlocked, setUnlocked] = useState(false);
   const [checking, setChecking] = useState(true);
   const [password, setPassword] = useState("");
-  const [error, setError] = useState(false);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    setUnlocked(isUnlocked());
-    setChecking(false);
+    let cancelled = false;
+
+    (async () => {
+      if (!isUnlocked()) {
+        setChecking(false);
+        return;
+      }
+
+      const token = getAdminToken();
+      if (!token) {
+        lock();
+        setChecking(false);
+        return;
+      }
+
+      try {
+        // Re-validate the stored token so a stale / rotated one re-locks the
+        // portal instead of leaving the admin screens half-open.
+        const res = await fetch("/api/admin/verify", {
+          method: "GET",
+          headers: { Authorization: `Bearer ${token}` },
+          cache: "no-store",
+        });
+        if (cancelled) return;
+        if (!res.ok) {
+          lock();
+        } else {
+          setUnlocked(true);
+        }
+      } catch {
+        // Server unreachable — keep the tab unlocked; individual API calls
+        // surface their own errors.
+        if (!cancelled) setUnlocked(true);
+      } finally {
+        if (!cancelled) setChecking(false);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
   }, []);
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setError(null);
+
+    try {
+      const res = await fetch("/api/admin/verify", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password }),
+      });
+
+      if (res.status === 401) {
+        setError("Incorrect password. Try again.");
+        setPassword("");
+        return;
+      }
+
+      if (!res.ok) {
+        setError("Cannot reach the server. Please try again.");
+        return;
+      }
+
+      const data = (await res.json()) as { ok?: boolean; token?: string };
+      if (!data.ok || !data.token) {
+        setError("Cannot reach the server. Please try again.");
+        return;
+      }
+
+      setAdminToken(data.token);
+      unlock();
+      setUnlocked(true);
+      setPassword("");
+    } catch {
+      setError("Cannot reach the server. Please try again.");
+    }
+  }
 
   if (checking) {
     return (
@@ -68,26 +136,14 @@ export function AdminGuard({ children }: { children: React.ReactNode }) {
               </p>
             </div>
 
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                if (password === OWNER_PASSWORD) {
-                  unlock();
-                  setUnlocked(true);
-                  setError(false);
-                } else {
-                  setError(true);
-                  setPassword("");
-                }
-              }}
-            >
+            <form onSubmit={handleSubmit}>
               <div className="mb-4">
                 <input
                   type="password"
                   value={password}
                   onChange={(e) => {
                     setPassword(e.target.value);
-                    setError(false);
+                    setError(null);
                   }}
                   placeholder="Password"
                   autoFocus
@@ -97,7 +153,7 @@ export function AdminGuard({ children }: { children: React.ReactNode }) {
                 />
                 {error && (
                   <p className="mt-2 text-sm font-bold text-red-600">
-                    Incorrect password. Try again.
+                    {error}
                   </p>
                 )}
               </div>

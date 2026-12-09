@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import MarkPaidControl from "@/components/admin/MarkPaidControl";
 import DeleteControl from "@/components/admin/DeleteControl";
+import { adminFetch } from "@/lib/admin-fetch";
 
 // ─── Inline FxRates type (adapted from @/lib/fx-rates) ──────────────────────
 export interface FxRates {
@@ -121,7 +122,7 @@ export default function SummaryClient() {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch("/api/pi/list", { cache: "no-store" });
+      const res = await adminFetch("/api/pi/list", { cache: "no-store" });
       if (!res.ok) {
         const t = await res.text();
         setError(`Load failed (${res.status}): ${t}`);

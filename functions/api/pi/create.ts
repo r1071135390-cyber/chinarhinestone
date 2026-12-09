@@ -7,10 +7,7 @@
  * app/administered/new-pi/NewPIClient.tsx) and inserts one row into
  * proforma_invoices.
  *
- * Auth: none. The browser cannot hold a secret — any token the client sends
- * is readable from the bundle — so a shared-secret header is not real
- * protection. This follows the same model as /api/admin/customers/list and
- * /api/admin/bank-accounts.
+ * Auth: requires Authorization: Bearer <ADMIN_TOKEN> (see _lib/admin-guard.ts).
  *
  * Money: the client sends major units (dollars). The DB stores cents
  * (subtotal_cents / shipping_cents / total_cents), so every amount is
@@ -20,6 +17,7 @@
 
 import { getSupabase, isPiStoreConfigured, piStoreEnvDiagnostic, type Env } from "../../_lib/supabase";
 import { jsonResponse } from "../../_lib/cors";
+import { requireAdmin } from "../../_lib/admin-guard";
 import { PagesFunction } from "../../_lib/pages-function";
 import {
   droppedImagesWarning,
@@ -72,6 +70,9 @@ function num(v: unknown): number {
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   const env = context.env;
   const siteSlug = env.SITE_SLUG ?? "chinarhinestone";
+
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   // The PI store lives in this site's own Supabase project. Without the
   // service_role key nothing can be saved — say so plainly, with the exact

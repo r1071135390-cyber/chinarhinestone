@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, Save, RefreshCw, AlertCircle, CheckCircle2, Building2, RotateCcw } from "lucide-react";
+import { adminFetch } from "@/lib/admin-fetch";
 import { SUPPORTED_CURRENCIES, type BankAccountRow as DbBankAccountRow, type SupportedCurrency } from "@/lib/bank-accounts";
 
 interface FormBankAccountRow {
@@ -417,7 +418,7 @@ export default function BankAccountsClient() {
 
   const fetchAll = useCallback(async () => {
     try {
-      const res = await fetch("/api/admin/bank-accounts", { cache: "no-store" });
+      const res = await adminFetch("/api/admin/bank-accounts", { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = (await res.json()) as {
         ok: boolean;
@@ -479,7 +480,7 @@ export default function BankAccountsClient() {
   const handleReset = async (currency: SupportedCurrency) => {
     if (!forms) return;
     try {
-      const res = await fetch("/api/admin/bank-accounts", { cache: "no-store" });
+      const res = await adminFetch("/api/admin/bank-accounts", { cache: "no-store" });
       if (!res.ok) return;
       const data = (await res.json()) as { ok: boolean; accounts?: DbBankAccountRow[] };
       const rows = data.accounts ?? [];
@@ -549,7 +550,7 @@ export default function BankAccountsClient() {
     });
     try {
       const r = current.row;
-      const res = await fetch("/api/admin/bank-accounts", {
+      const res = await adminFetch("/api/admin/bank-accounts", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

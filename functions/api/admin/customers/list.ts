@@ -12,6 +12,7 @@
 
 import { getSupabase, isPiStoreConfigured, type Env } from "../../../_lib/supabase";
 import { jsonResponse } from "../../../_lib/cors";
+import { requireAdmin } from "../../../_lib/admin-guard";
 import { PagesFunction } from "../../../_lib/pages-function";
 import {
   PI_CUSTOMER_FIELDS,
@@ -24,11 +25,9 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   const env = context.env;
   const siteSlug = env.SITE_SLUG ?? "chinarhinestone";
 
-  // No token gate here on purpose. The browser cannot hold a secret — any
-  // token the client sends is readable by anyone — so a shared-secret header
-  // is not real protection. The admin pages are password-gated in the UI and
-  // /api/admin/bank-accounts (the other admin data endpoint) follows the
-  // same model.
+  // Admin data — requires Authorization: Bearer <ADMIN_TOKEN>.
+  const guard = requireAdmin(context);
+  if (guard) return guard;
 
   // The PI store is not connected yet — an empty list is the correct answer
   // here, not an error. The warning explains why it is empty.

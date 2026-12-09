@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { BadgeCheck, RefreshCw, Undo2, X, AlertTriangle } from "lucide-react";
+import { adminFetch } from "@/lib/admin-fetch";
 
 /**
  * Mark Paid / Revert control for the admin PI lists.
@@ -64,7 +65,7 @@ export default function MarkPaidControl({
     setSubmitting(true);
     setError(null);
     try {
-      const res = await fetch("/api/pi/mark-paid", {
+      const res = await adminFetch("/api/pi/mark-paid", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
