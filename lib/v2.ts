@@ -1132,6 +1132,17 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Screen printing, heat transfer, DTF or embroidery? Compare minimums, unit cost, hand feel, detail, durability and lead time — and see which method fits your order volume.",
   },
+  {
+    /* Long-tail: owns the "custom silicone heat transfers", "3D silicone
+     * transfer" and "silicone transfer thickness" SERPs. Walks through the
+     * silicone family by thickness and colour option, with deep links to
+     * seven silicone product pages. */
+    slug: "custom-silicone-heat-transfers-guide",
+    name: "Custom Silicone Heat Transfers: Types, Thickness & How to Choose",
+    category: "Guides",
+    tagline:
+      "Standard, 3D thick, HD 3D, thin flat, multi-color and gradient silicone heat transfers explained — thicknesses, hand feel, which garments suit silicone, and MOQ, sampling and lead times.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */

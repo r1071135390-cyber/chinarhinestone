@@ -1060,6 +1060,124 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+  "custom-silicone-heat-transfers-guide": {
+    intro:
+      "Silicone is the decoration most buyers now picture when they think of a premium raised logo: soft under the fingers, matte on the surface and able to stretch with a performance garment without cracking. But “silicone transfer” is not one product. It is a family of thicknesses and colour options, and the right one for a stretch tee is not the right one for a streetwear hoodie. This guide walks through each type, the thicknesses, how to choose by garment and how a silicone order runs from artwork to delivery.",
+    sections: [
+      {
+        heading: "What Is a Silicone Heat Transfer?",
+        paragraphs: [
+          "A silicone heat transfer is a graphic screen-printed in silicone ink onto a carrier film and supplied ready to apply. The garment maker places it on the garment and presses it, so the decoration becomes a fast final step that needs no sewing and no printing line on the garment floor. Because the transfer is made in advance, colour, size and thickness are controlled to a specification and repeated across orders.",
+          "Silicone sits on the surface of the fabric rather than dyeing it. What separates it from other transfers is the combination of a soft raised feel, strong stretch recovery and wash durability. Those three properties are why it has become the standard for performance wear, where the fabric is elastic and the garment is washed hot and often. The [heat transfer guide](/resources/heat-transfer-guide) places silicone among the other technologies, and the [durability guide](/resources/heat-transfer-durability) explains how wash and stretch testing confirm each programme.",
+        ],
+        image: {
+          src: "/images/tech-silicone.jpg",
+          alt: "Close-up of a dark grey raised silicone letter B logo with crisp rounded edges applied to a charcoal ribbed knit garment",
+          caption:
+            "A standard raised silicone logo: clean edges, a soft raised surface and no hard plastic feel.",
+        },
+      },
+      {
+        heading: "Silicone Thickness Types: From Thin Flat to HD 3D",
+        paragraphs: [
+          "Thickness is the first decision. It sets the visual impact, the hand feel and, because thicker badges use more material, the price.",
+        ],
+        table: {
+          caption: "Silicone transfer types by thickness and best use",
+          headers: ["Type", "Typical thickness", "Hand feel", "Best for"],
+          rows: [
+            ["Thin flat silicone", "Low profile", "Smooth, minimal raise", "Subtle branding and small clean logos"],
+            ["Standard silicone", "0.3 – 0.5mm", "Soft, slightly raised", "Everyday raised logos; most economical silicone"],
+            ["3D thick silicone", "0.8 – 1.2mm", "Clearly raised, still soft", "Streetwear, team logos, caps and chest badges"],
+            ["HD 3D silicone", "1.5 – 2.5mm", "Heaviest, most substantial", "Premium athletic and luxury streetwear labels"],
+          ],
+        },
+      },
+      {
+        heading: "How to Choose the Right Thickness",
+        paragraphs: [
+          "Choose by garment and by the size of the graphic. Standard silicone, at 0.3 to 0.5mm, is the entry point and the most economical option. It gives a clean raised logo and the best stretch recovery of any silicone we make, which makes it the safe default for performance knits.",
+          "3D thick silicone is roughly twice as thick. It gives a pronounced raised effect with crisp edges while staying soft to the touch, and suits streetwear, team logos, caps and chest badges where a flat logo would look weak. HD 3D silicone is the flagship at 1.5 to 2.5mm, with the most dramatic raise and the heaviest hand feel. It is the thickness seen on premium athletic wear and high-end labels, and it costs more because it uses more material.",
+          "Use thin flat silicone where the design calls for the soft surface of silicone without a raised profile, for example a small chest logo on a light garment.",
+        ],
+        links: [
+          { label: "Standard silicone heat transfers", href: "/heat-transfers/silicone-heat-transfers" },
+          { label: "3D thick silicone transfers", href: "/heat-transfers/silicone-3d-thick" },
+          { label: "High-density 3D silicone", href: "/heat-transfers/silicone-3d-density" },
+          { label: "Thin flat silicone transfers", href: "/heat-transfers/silicone-thin-flat" },
+        ],
+      },
+      {
+        heading: "Colour Options: Multi-Color, Gradient and Metallic",
+        paragraphs: [
+          "Colour is the second decision and it is independent of thickness. Multi-color silicone puts several silicone colours into one transfer, so a mascot, a character or a two-tone logo is applied in a single press. Give Pantone references for critical brand colours, because screens vary and references do not.",
+          "Gradient silicone is a colour variant rather than a thickness variant. It blends one shade into another inside a single logo to create an ombre effect that flat-colour silicone cannot achieve, and it can be produced at standard, thick or HD thickness. It suits limited drops, collaborations and lines where colour depth matters as much as physical depth. Metallic-look silicone combines the soft hand of silicone with the visual punch of metal. All of them sit in the [3D and raised transfer family](/heat-transfers/3d-raised-heat-transfers).",
+        ],
+        links: [
+          { label: "Multi-color silicone transfers", href: "/heat-transfers/silicone-multi-color" },
+          { label: "Gradient silicone transfers", href: "/heat-transfers/silicone-gradient" },
+          { label: "Metallic-look silicone transfers", href: "/heat-transfers/silicone-metallic-look" },
+        ],
+      },
+      {
+        heading: "Silicone vs PU: When Silicone Wins",
+        paragraphs: [
+          "PU is the other common transfer material, and both wash well when correctly matched to the fabric. Silicone leads on stretch garments because it recovers after repeated flexing, and it is the only route to a genuinely raised badge. PU is thinner and is a cost-effective choice for names, numbers and flat multi-colour graphics. The full comparison of hand feel, durability, cost and application is in [silicone vs PU heat transfers](/resources/silicone-vs-pu).",
+        ],
+      },
+      {
+        heading: "Which Garments Suit Silicone",
+        paragraphs: [
+          "Silicone performs best on cotton, polyester and blends, and on elastic knits with elastane where its stretch recovery keeps the edges from lifting. It is widely used for performance wear, team jerseys, streetwear, hoodies, caps and chest badges. Check the fabric before sampling a new substrate: heavily coated or heavily elasticated surfaces need an application test first. The [fabric compatibility guide](/resources/fabric-compatibility) gives the matrix by technology, and the [best heat transfers for sportswear](/resources/best-heat-transfers-for-sportswear) covers performance programmes in detail.",
+        ],
+      },
+      {
+        heading: "How to Apply Silicone Transfers",
+        paragraphs: [
+          "Application is a heat press step, but the settings are not interchangeable between fabrics. Temperature, time and pressure differ for cotton, polyester, nylon and elastic blends, and the adhesive grade is matched to the fabric when the transfer is made. Pressing at the wrong setting is the most common cause of edge lifting and poor adhesion. Use the [heat press temperature and time chart](/resources/heat-press-temperature-chart) for the settings per material and the [application guide](/resources/heat-transfer-application-guide) for the full procedure. Where required, application parameters are confirmed on your actual fabric with wash and stretch testing before bulk production.",
+        ],
+        image: {
+          src: "/images/tech-3d.jpg",
+          alt: "Raised dark grey silicone B2B.MIS lettering with a thick 3D profile on a charcoal marle sweatshirt",
+          caption:
+            "Thick 3D silicone lettering: a pronounced raised effect with crisp edges that stays soft to the touch.",
+        },
+      },
+      {
+        heading: "Ordering Custom Silicone Transfers: MOQ, Sampling and Lead Time",
+        paragraphs: [
+          "Custom heat transfers are produced from 50 pieces per design, and silicone programmes commonly start higher, at 100 to 500 pieces, depending on the specification. Repeat designs are produced again with no additional tooling cost. Send vector artwork with the dimensions and Pantone references, and state the garment fabric so that the adhesive grade can be matched.",
+          "Samples take 5 to 10 days and bulk production 10 to 25 days depending on technology and quantity. Approve the sample on your own garment fabric before releasing bulk, because that is the point at which adhesion, stretch and colour are confirmed. The [guide to sourcing custom heat transfers from China](/resources/sourcing-custom-heat-transfers-from-china) covers MOQ, QC and shipping for a first order, and the [artwork guidelines](/resources/artwork-guidelines) list the file formats and sizing requirements.",
+        ],
+        links: [
+          { label: "Request a quote", href: "/get-a-quote" },
+          { label: "Contact the factory", href: "/contact" },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What thicknesses do custom silicone heat transfers come in?",
+        a: "Standard silicone is 0.3 to 0.5mm, 3D thick silicone is 0.8 to 1.2mm and HD 3D silicone is 1.5 to 2.5mm. Thin flat silicone offers a smooth surface with minimal raise.",
+      },
+      {
+        q: "What is the MOQ for custom silicone transfers?",
+        a: "Custom heat transfers are produced from 50 pieces per design. Silicone programmes commonly start at 100 to 500 pieces depending on the specification, and repeat designs carry no additional tooling cost.",
+      },
+      {
+        q: "Are silicone heat transfers good for stretch fabrics?",
+        a: "Yes. Silicone has the best stretch recovery of the transfer materials we produce and keeps its adhesion and appearance through repeated flexing, which is why it is the standard choice for performance wear.",
+      },
+      {
+        q: "Can a silicone transfer have several colours?",
+        a: "Yes. Multi-color silicone places several colours in one transfer that is applied in a single press. Gradient silicone blends one shade into another inside a single logo, and both are available at any thickness.",
+      },
+      {
+        q: "How long do silicone transfer samples and bulk orders take?",
+        a: "Samples take 5 to 10 days and bulk production takes 10 to 25 days depending on technology and quantity.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -1134,7 +1252,19 @@ export async function generateMetadata({
                   "garment decoration method comparison",
                   "custom heat transfer manufacturer China",
                 ]
-              : [
+              : resource.slug === "custom-silicone-heat-transfers-guide"
+                ? [
+                    "custom silicone heat transfers",
+                    "silicone heat transfer types",
+                    "3D silicone transfers",
+                    "high density silicone transfer",
+                    "standard silicone thickness",
+                    "silicone transfers for sportswear",
+                    "multi color silicone transfer",
+                    "gradient silicone heat transfer",
+                    "silicone transfer manufacturer China",
+                  ]
+                : [
                   `${resource.name.toLowerCase()}`,
                   "custom heat transfer guide",
                   "garment decoration guide",
@@ -1250,7 +1380,9 @@ export default async function ResourcePage({
           ? "2026-10-20"
           : resource.slug === "screen-printing-vs-heat-transfer"
             ? "2026-12-01"
-            : "2026-09-23",
+            : resource.slug === "custom-silicone-heat-transfers-guide"
+              ? "2026-12-10"
+              : "2026-09-23",
     dateModified:
       resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"
@@ -1258,7 +1390,9 @@ export default async function ResourcePage({
           ? "2026-10-20"
           : resource.slug === "screen-printing-vs-heat-transfer"
             ? "2026-12-01"
-            : "2026-09-23",
+            : resource.slug === "custom-silicone-heat-transfers-guide"
+              ? "2026-12-10"
+              : "2026-09-23",
   });
 
   const breadcrumbSchema = {
