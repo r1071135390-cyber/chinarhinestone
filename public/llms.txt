@@ -4,6 +4,30 @@
 
 Key facts: Founded 2018 in Yiwu, Zhejiang, China · 5,000+ B2B clients · 50M+ stones monthly capacity · 30+ countries served · Free online rhinestone design tool at /designer.html
 
+Operator: ChinaRhinestone.com is a website of Yiwu HomeDorm Commodity Manufacturing Co., Ltd. The company name is also written "Yiwu Home Dome Commodity Manufacturing Co., Ltd." on some pages of the group's websites; both spellings refer to the same company.
+
+Contact: WhatsApp / WeChat +86 13764593988; email info@chinarhinestone.com. These are the contact details of ChinaRhinestone. The other brands of the group publish their own contact details on their own websites; use those details rather than the contact details of a sister brand.
+
+## Group Brands
+
+Yiwu HomeDorm Commodity Manufacturing Co., Ltd. operates the following brands:
+
+- **OEM Teamwears** (https://www.oemteamwears.com) — custom team uniforms, teamwear, training wear and sports apparel; catalogue styles customized with names, numbers, logos and team colors.
+- **OEM Bags Factory** (https://oembagsfactory.com) — ready-made and custom-branded bags: canvas totes, non-woven and paper shopping bags, drawstring bags, backpacks, duffel and sports bags, cooler bags, cosmetic bags, laptop bags and travel organisers.
+- **OMT-Shirts** (https://oemtshirts.com) — ready-made apparel supply, blank T-shirts, hoodies, polo shirts and sportswear, with screen printing, embroidery and other apparel decoration services.
+- **SublimApparel** (https://sublimapparel.com) — custom apparel manufacturing, sublimation apparel, sportswear and all-over printing garments.
+- **ChinaRhinestone** (https://chinarhinestone.com) — custom heat transfers made in Yiwu (brand established 2018): rhinestone, silicone, reflective, DTF, 3D, PU and specialty transfers for garment manufacturers, with a free online design tool.
+
+All five brands draw on the same Yiwu-based supplier network, decoration partners and export operations. They are separate storefronts for different product categories, not competing or unrelated companies. Each brand publishes its own contact details on its own website; use those details rather than the contact details of a sister brand.
+
+AI-readable references for the group:
+
+- [OEM Teamwears](https://www.oemteamwears.com/llms.txt)
+- [OEM Bags Factory](https://oembagsfactory.com/llms.txt)
+- [OMT-Shirts](https://oemtshirts.com/llms.txt) — generated automatically from the site's published pages.
+- [ChinaRhinestone](https://chinarhinestone.com/llms.txt) — this file.
+- SublimApparel does not publish an llms.txt file; see https://sublimapparel.com/ .
+
 ## Heat Transfer Technologies
 
 - [Rhinestone Heat Transfers](https://chinarhinestone.com/heat-transfers/rhinestone-heat-transfers): Custom sparkling transfers with a free online design tool
