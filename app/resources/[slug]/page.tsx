@@ -1334,6 +1334,21 @@ export async function generateMetadata({
                   },
                 ],
               }
+          : resource.slug === "custom-silicone-heat-transfers-guide"
+            ? {
+                type: "article",
+                title: resource.name,
+                description: resource.tagline,
+                url: `${SITE_URL}/resources/${resource.slug}`,
+                images: [
+                  {
+                    url: `${SITE_URL}/images/tech-silicone.jpg`,
+                    width: 2240,
+                    height: 1680,
+                    alt: "Close-up of a dark grey raised silicone letter B logo with crisp rounded edges applied to a charcoal ribbed knit garment",
+                  },
+                ],
+              }
             : undefined,
   };
 }
