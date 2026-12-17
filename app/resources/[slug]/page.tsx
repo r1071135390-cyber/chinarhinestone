@@ -1178,6 +1178,174 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  /* Placement & sizing: the question every buyer must answer before
+   * artwork is finalised, because a transfer's size is fixed when the
+   * artwork is cut. Presents industry-standard placement starting
+   * points (chest centre, left chest, full back, sleeve, cap front)
+   * and sizing by garment and age group — framed as common guidelines,
+   * not factory specs — then maps placement choices to each transfer
+   * technology (rhinestone SS sizes, silicone thickness, DTF, PU,
+   * reflective) and closes with MOQ and lead-time facts. */
+  "heat-transfer-placement-guide": {
+    intro:
+      "A transfer can be produced perfectly and still look wrong on the garment — too close to the collar, running into a placket, or sized for an adult tee when the order is youth fit. Placement and size are therefore specified before the transfer is produced, not improvised at the press. This guide collects the industry-standard starting points for where and how large to place rhinestone, silicone, DTF and other heat transfers on garments, and shows how to turn those guidelines into a written production spec.",
+    sections: [
+      {
+        heading: "Why Placement and Size Are Specified Before Production",
+        paragraphs: [
+          "A heat transfer arrives as a finished graphic on a carrier film, cut to the size the approved artwork specifies. That size is fixed at production, so the question of how large and where has to be answered while the artwork is still on the drawing board. The [artwork guidelines](/resources/artwork-guidelines) explain how to supply artwork at final size — and final size is exactly what this article helps you decide.",
+          "Placement also has a consistency dimension. A brand logo that sits 7 cm below the collar on one shirt and 11 cm on the next looks careless on a retail shelf, and for uniforms and teamwear it breaks the uniform. Production lines solve this with placement templates and press jigs, and those only work once a single written placement spec exists for the design.",
+        ],
+      },
+      {
+        heading: "Standard Placements at a Glance",
+        paragraphs: [
+          "The decorated-apparel industry works with a small set of standard placements. The widths and distances below are common industry guidelines for adult garments — starting points to agree with your decorator, not factory specifications. How they scale for youth and other garment types follows in the next sections.",
+        ],
+        table: {
+          caption: "Common adult placement guidelines for heat transfers",
+          headers: ["Placement", "Typical width (adult)", "Position guide", "Commonly used for"],
+          rows: [
+            ["Full front (chest centre)", "10 – 12 in / 25 – 30 cm", "Top edge about 3 – 4 in below the collar seam", "Bold graphics, retail and event apparel"],
+            ["Left chest", "3 – 4 in / 7.5 – 10 cm", "About 3 in below the collar seam, centred between the placket line and the sleeve seam", "Brand logos, uniform and corporate wear"],
+            ["Full back", "12 – 14 in / 30 – 35 cm", "Top edge about 3 – 5 in below the collar seam", "Large graphics, sponsor logos, back numbers"],
+            ["Upper back", "8 – 10 in / 20 – 25 cm", "Below the collar and above a full back print", "Player names and numbers on teamwear"],
+            ["Sleeve", "2 – 3.5 in / 5 – 9 cm", "Centred on the outer sleeve, roughly 2 – 4 in below the shoulder seam or above the hem", "Secondary branding, small icons"],
+            ["Back neck (nape)", "2 – 3 in / 5 – 7.5 cm", "About 2 – 3 in below the back collar seam", "Label-style branding, small marks"],
+            ["Cap front", "Up to about 2.5 × 1.5 in", "About 1 in above the brim seam, centred on the front panel", "Compact logos on structured caps"],
+          ],
+        },
+      },
+      {
+        heading: "Front Placements: Chest Centre and Left Chest",
+        paragraphs: [
+          "The full front placement carries the graphic with the most visual weight. Keep the top edge about 3 to 4 in (7.5 to 10 cm) below the collar seam and let the graphic finish well above the hem so it reads cleanly whether the garment is worn tucked or loose. On a standard adult tee, 10 to 12 in wide is the common range; a graphic much wider than that starts to wrap under the arms on smaller sizes, which is why youth runs step the width down several inches.",
+          "The left chest is the default for corporate logos, polos and uniforms. The common guide is a logo 3 to 4 in wide with its top edge about 3 in below the collar seam, centred horizontally between the centre line and the sleeve seam. On button plackets and henleys, keep the graphic clear of the placket so buttons do not sit on top of it. When a design combines a full front graphic with a left chest logo, treat both as one layout so the two transfers do not compete for the same space.",
+        ],
+        image: {
+          src: "/images/case-sportswear.jpg",
+          alt: "Silicone logo transfer applied to the chest of a sportswear garment from a production case study",
+          caption:
+            "A chest logo applied as a silicone transfer: the placement and size are decided in the artwork, before the transfer is produced.",
+        },
+      },
+      {
+        heading: "Back, Sleeve and Neck Placements",
+        paragraphs: [
+          "A full back print is the largest standard placement: commonly 12 to 14 in wide on an adult garment, starting 3 to 5 in below the collar. On teamwear the upper back carries player names and numbers, with the number commonly sized at 8 to 10 in and the name in a smaller height above it. Keep everything clear of the collar seam, and plan around any yoke or hood seam that crosses the back — a transfer pressed across a seam will not adhere evenly.",
+          "Sleeves take small secondary graphics: 2 to 3.5 in wide, centred on the outer sleeve and sitting a few inches below the shoulder seam or above the hem, while long sleeves can carry a narrow vertical mark instead. The back neck placement — a 2 to 3 in mark a couple of inches below the back collar seam — is a popular label-style position on retail garments.",
+        ],
+        links: [
+          { label: "Names & numbers transfers", href: "/applications/name-number-transfers" },
+        ],
+      },
+      {
+        heading: "Caps and Headwear",
+        paragraphs: [
+          "Caps constrain placement the most. The structured front panel usually takes a logo up to about 2.5 in wide and 1.5 in high, sitting roughly 1 in above the brim seam; side and back panels take smaller marks of 1 to 2 in. Because the panels are curved, application is done on a cap form or a curved-surface press. Rhinestone and thin PU transfers both work well at this compact scale, while thick HD silicone can struggle to conform to the curve.",
+        ],
+      },
+      {
+        heading: "Sizing by Garment and Age Group",
+        paragraphs: [
+          "The same placement logic scales down for smaller wearers. The widths below are common guidelines used across the industry — measure against your actual size set and confirm on a sample before bulk.",
+        ],
+        bullets: [
+          "Adult S–XL: full front 10 – 12 in, full back 12 – 14 in, left chest 3 – 4 in",
+          "Youth (roughly ages 6–14): step down about 2 in per placement — full front 8 – 9 in, full back 9 – 10 in, left chest 2 – 3 in",
+          "Toddler: full front 4 – 6 in, with the distance from the collar scaled to the smaller garment",
+          "Oversized and tall fits: the same widths usually work, but the start point can sit 1 in lower to keep the graphic visually centred",
+          "Rule of thumb: keep the distance-from-collar proportion consistent across sizes and scale the width, so the graphic sits at the same visual height in every size of the range",
+        ],
+      },
+      {
+        heading: "Placement and Size by Transfer Technology",
+        bullets: [
+          "Rhinestone — stone size sets the minimum scale of detail: a design built from SS10 stones reads finer than one built from SS16 or SS20, and dense fills increase stone count and cost. The [rhinestone sizes chart](/resources/rhinestone-sizes-chart) converts every SS size to millimetres and inches",
+          "Silicone — thickness changes visual weight, so size the graphic to the thickness: standard silicone (0.3 – 0.5mm) works at any size, while HD 3D silicone (1.5 – 2.5mm) is bold enough that a slightly smaller badge carries the same impact. Keep every silicone transfer off seams and high-stretch zones so the edges stay clean",
+          "DTF — thin and full-colour, so it handles photographic full front and full back graphics well; leave a margin from seams, zips and collar tape",
+          "Reflective — most effective where visibility matters: lower back, sleeves and torso panels on workwear and sportswear",
+          "PU — the natural choice for names, numbers and thin lettering, sized to standard teamwear number heights",
+        ],
+        links: [
+          { label: "Rhinestone heat transfers", href: "/heat-transfers/rhinestone-heat-transfers" },
+          { label: "Silicone heat transfers", href: "/heat-transfers/silicone-heat-transfers" },
+          { label: "DTF heat transfers", href: "/heat-transfers/dtf-heat-transfers" },
+          { label: "Reflective heat transfers", href: "/heat-transfers/reflective-heat-transfers" },
+        ],
+        image: {
+          src: "/images/case-fashion.jpg",
+          alt: "Custom rhinestone transfer applied to a fashion garment from a production case study",
+          caption:
+            "A rhinestone transfer on a fashion garment: stone size, layout and placement are all fixed before the transfer is produced.",
+        },
+      },
+      {
+        heading: "Adapting Placement to the Garment",
+        paragraphs: [
+          "Garment construction changes the numbers as much as the wearer does. Use the same references — collar seam, centre line, sleeve seam — and adjust for what is in the way:",
+        ],
+        bullets: [
+          "Polos and button shirts: keep chest branding above and clear of the placket; the left chest position is standard",
+          "Hoodies: front graphics sit above the kangaroo pocket or on the chest, and full back prints clear the hood seam",
+          "Jackets and outerwear: chest and back placements follow tee guidelines, but check interlinings, zips and crossed seams first",
+          "Tanks and vests: reduce widths by 1 to 2 in, because the armholes cut into the printable area",
+        ],
+      },
+      {
+        heading: "Common Placement Mistakes",
+        bullets: [
+          "Placing by eye instead of by reference — always measure from the collar seam, not from the neckline edge",
+          "Using one graphic size across every size in an order instead of stepping it down for youth and smaller fits",
+          "Letting a large full front graphic finish too close to the hem, where it looks unbalanced on the body",
+          "Pressing across seams, plackets or collar tape, where the transfer cannot bond evenly",
+          "Marking placement on a stretched garment — mark and press while the garment is relaxed",
+          "Skipping the sample press: one garment pressed at the real position catches most errors before the run starts",
+        ],
+      },
+      {
+        heading: "Turning a Guideline into a Production Spec",
+        paragraphs: [
+          "Convert the guideline into three numbers for every design: the width and height of the graphic, the distance from a fixed reference such as the collar seam, and the horizontal reference such as the centre line or the sleeve seam. Mark the position on a physical sample with tailor's chalk or placement tape, press one garment, and photograph it for approval before the run starts.",
+          "Placement is only half the spec — temperature, time and pressure decide whether the transfer bonds. The [heat press temperature and time chart](/resources/heat-press-temperature-chart) lists settings per material and fabric, and the [application guide](/resources/heat-transfer-application-guide) walks through the full pressing procedure. Confirm adhesion on your actual fabric before bulk, because coated or high-stretch substrates need testing first — the [fabric compatibility guide](/resources/fabric-compatibility) maps which technologies suit which fabrics.",
+        ],
+      },
+      {
+        heading: "Ordering Transfers for a Placement Programme",
+        paragraphs: [
+          "Custom heat transfers are produced from 50 pieces per design, and silicone programmes commonly start at 100 to 500 pieces depending on the specification. Repeat designs are produced again with no additional tooling cost, so a placement spec agreed once carries over to every reorder.",
+          "Samples take 5 to 10 days and bulk production 10 to 25 days depending on technology and quantity; faster is possible at a price. Once a sample is approved, a sampled bulk order takes roughly 7 to 10 business days to produce. Send artwork at final size with the placement dimensions noted, and the transfers arrive ready to press at the positions you specified.",
+        ],
+        links: [
+          { label: "Request a quote", href: "/get-a-quote" },
+          { label: "Contact the factory", href: "/contact" },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "How far below the collar should a chest logo sit?",
+        a: "The common industry guideline is about 3 to 4 in (7.5 to 10 cm) below the collar seam for a full front graphic, and about 3 in for a left chest logo centred between the placket line and the sleeve seam. Treat these as starting points and confirm the position on a sample garment.",
+      },
+      {
+        q: "How big should a full back transfer be?",
+        a: "Adult garments commonly take a full back transfer 12 to 14 in wide with the top edge 3 to 5 in below the collar. Youth garments usually step down to 9 to 10 in, and the upper back name-and-number area is commonly 8 to 10 in.",
+      },
+      {
+        q: "Does the transfer technology change placement and size?",
+        a: "Yes. Silicone thickness changes visual weight — standard silicone is 0.3 to 0.5mm, 3D thick silicone 0.8 to 1.2mm and HD 3D silicone 1.5 to 2.5mm, so thicker badges are kept smaller to avoid feeling heavy. Rhinestone stone size (SS) sets the minimum scale of detail, while thin DTF and PU suit large full-colour areas and lettering.",
+      },
+      {
+        q: "Can a transfer be placed across a seam or a placket?",
+        a: "It should not be. A transfer pressed across a seam, zip or placket will not adhere evenly and the edge will lift, so placement specs keep a margin from seams, collar tape and hardware. Caps are applied on a curved form for the same reason.",
+      },
+      {
+        q: "What are the MOQ and lead times for custom transfers?",
+        a: "Custom heat transfers are produced from 50 pieces per design, and MOQ varies by technology — rhinestone, silicone and reflective typically start at 100 to 500 pieces, while DTF can run lower and hot-fix rolls are the most flexible. Samples take 5 to 10 days and bulk production 10 to 25 days depending on technology and quantity; a sampled bulk order then takes roughly 7 to 10 business days to produce.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -1264,6 +1432,19 @@ export async function generateMetadata({
                     "gradient silicone heat transfer",
                     "silicone transfer manufacturer China",
                   ]
+              : resource.slug === "heat-transfer-placement-guide"
+                ? [
+                    "heat transfer placement guide",
+                    "t-shirt logo placement and size",
+                    "heat transfer size chart",
+                    "left chest logo placement",
+                    "full back print size",
+                    "sleeve print placement",
+                    "cap logo placement size",
+                    "youth shirt transfer size",
+                    "dtf transfer placement",
+                    "custom heat transfer manufacturer China",
+                  ]
                 : [
                   `${resource.name.toLowerCase()}`,
                   "custom heat transfer guide",
@@ -1349,6 +1530,21 @@ export async function generateMetadata({
                   },
                 ],
               }
+          : resource.slug === "heat-transfer-placement-guide"
+            ? {
+                type: "article",
+                title: resource.name,
+                description: resource.tagline,
+                url: `${SITE_URL}/resources/${resource.slug}`,
+                images: [
+                  {
+                    url: `${SITE_URL}/images/tech-rhinestone.jpg`,
+                    width: 2240,
+                    height: 1680,
+                    alt: "Sparkling rhinestone heat transfer with precisely placed crystal stones applied to a garment — stone layout, placement and size are fixed before production",
+                  },
+                ],
+              }
             : undefined,
   };
 }
@@ -1397,7 +1593,9 @@ export default async function ResourcePage({
             ? "2026-12-01"
             : resource.slug === "custom-silicone-heat-transfers-guide"
               ? "2026-12-10"
-              : "2026-09-23",
+              : resource.slug === "heat-transfer-placement-guide"
+                ? "2026-12-17"
+                : "2026-09-23",
     dateModified:
       resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"
@@ -1407,7 +1605,9 @@ export default async function ResourcePage({
             ? "2026-12-01"
             : resource.slug === "custom-silicone-heat-transfers-guide"
               ? "2026-12-10"
-              : "2026-09-23",
+              : resource.slug === "heat-transfer-placement-guide"
+                ? "2026-12-17"
+                : "2026-09-23",
   });
 
   const breadcrumbSchema = {

@@ -1143,6 +1143,22 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Standard, 3D thick, HD 3D, thin flat, multi-color and gradient silicone heat transfers explained — thicknesses, hand feel, which garments suit silicone, and MOQ, sampling and lead times.",
   },
+  {
+    /* Long-tail: placement and sizing is the question every buyer asks
+     * before artwork is finalised. Owns the "heat transfer placement
+     * guide", "t-shirt logo placement and size" and "heat transfer size
+     * chart" SERPs. Presents industry-standard placement starting
+     * points (chest centre, left chest, full back, sleeve, cap front)
+     * and sizing by garment type and age group, deep-linking into the
+     * application, artwork, stone-size, press-setting and fabric
+     * articles plus the rhinestone/silicone/DTF/reflective product
+     * funnel. */
+    slug: "heat-transfer-placement-guide",
+    name: "Heat Transfer Placement Guide",
+    category: "Guides",
+    tagline:
+      "Where and how large to place rhinestone, silicone and DTF transfers — standard chest, back, sleeve and cap placements, and size guidance by garment type.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */
