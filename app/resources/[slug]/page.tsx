@@ -1346,6 +1346,112 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+  "reflective-heat-transfers-guide": {
+    /* Long-tail: buyers sourcing hi-vis decoration type this verbatim —
+     * workwear manufacturers, running and cycling brands and streetwear
+     * labels all search "reflective heat transfer". Owns the "reflective
+     * heat transfers", "reflective transfer for workwear" and "rainbow
+     * reflective" SERPs. Walks through the four reflective finishes,
+     * standards ownership, application and wash durability, with deep
+     * links to the reflective family and its four product pages. */
+    intro:
+      "Reflective heat transfers put retroreflective material exactly where a garment needs it — a logo on the chest, a band across the back, a name on a sleeve — without sewing on a tape or a patch. This guide covers how the reflective effect works, the four finishes in the range, where each one earns its place, how visibility standards are owned, and what happens between artwork approval and delivery.",
+    sections: [
+      {
+        heading: "What makes a heat transfer reflective",
+        paragraphs: [
+          "A reflective transfer carries a layer of retroreflective material — millions of tiny optical elements that send light back toward its source. Under a car headlight or a torch beam, the logo or band appears to glow; in ordinary daylight it reads as a silver-grey graphic, a coloured print or a high-gloss finish depending on the family you chose. The effect is built into the transfer itself, so the decoration is produced on our carrier film first and pressed onto the finished garment with a heat press — the same workflow as every other transfer technology.",
+          "That production route matters for garment makers: reflective decoration becomes a fast final step instead of a sewing operation, and the artwork can take any shape — a company logo, lettering, a geometric band or a full chest graphic — rather than the straight tape strips that sewn-on reflective ribbon gives you. The [reflective heat transfers](/heat-transfers/reflective-heat-transfers) family page shows the range; this article walks through choosing and specifying it.",
+        ],
+        image: {
+          src: "/images/tech-reflective.jpg",
+          alt: "Close-up of navy blue workwear fabric carrying a silver reflective band across the seam and a silver reflective geometric logo, both returning a bright highlight under a directed light source",
+          caption:
+            "A reflective logo and band on the same garment — the logo is cut to artwork shape, not a straight tape strip.",
+        },
+      },
+      {
+        heading: "The four reflective finishes",
+        paragraphs: [
+          "The family splits into four finishes, and the choice is really a choice about what the garment looks like with the lights off:",
+          "Silver-grey is the safety classic — the bright silver graphic everyone reads as hi-vis. It is the choice for [workwear and safety apparel](/heat-transfers/reflective-heat-transfers), it is wash-durable under industrial laundering, and it is the finish specified for garments that have to satisfy a visibility standard. [Silver-grey reflective transfers](/heat-transfers/reflective-silver-grey) carry the specification detail.",
+          "Multi-color reflective keeps the daytime brand: the logo holds its printed colour in daylight and gains nighttime visibility under headlights — the finish for sportswear and teamwear where the club colour is not negotiable. [Multi-color reflective transfers](/heat-transfers/reflective-multi-color) show the effect.",
+          "High-gloss is the premium silver: a brighter, more mirror-like return aimed at running and outdoor performance apparel. [High-gloss reflective transfers](/heat-transfers/reflective-high-gloss) suit brands that want the safety read and a premium surface in one.",
+          "Rainbow reflective shifts colour with the viewing angle and flashes multicolour under light — a fashion statement first and a safety effect second, which is why streetwear and limited collections buy it. [Rainbow reflective transfers](/heat-transfers/reflective-rainbow) carry the fashion-facing detail.",
+        ],
+      },
+      {
+        heading: "Where reflective transfers earn their place",
+        paragraphs: [
+          "Workwear is the anchor market. Hi-vis jackets and coveralls carry reflective bands across the torso, shoulders and sleeves; company logos and name badges in reflective finish keep the branding visible in the same conditions the bands are specified for. Garment manufacturers running [workwear programmes](/industries/workwear-manufacturers) order the bands and the branding as one transfer set, pressed in a single pass.",
+          "Running, cycling and outdoor apparel is the second big buyer. A heel-strike logo on a running jacket, a seat-tube graphic on a cycling shell or a shoulder mark on an outdoor layer all put retroreflective material where drivers actually look. Multi-color and high-gloss finishes dominate here because the daytime look has to sell the garment first — the reflective return is the bonus at dusk.",
+          "Streetwear is the newest and fastest-growing buyer. Rainbow reflective logos flash multicolour in photos, which is exactly what a limited drop needs, and the effect costs the same as a solid print to produce. Teamwear programmes complete the picture: club badges and player numbers in reflective finish for training kits that finish sessions after dark.",
+        ],
+        image: {
+          src: "/images/case-workwear.jpg",
+          alt: "Row of lime-yellow hi-vis work jackets hanging on a factory production rail, each trimmed with silver reflective bands across the shoulders and sleeves",
+          caption:
+            "Hi-vis jackets with reflective bands and branding — bands and logos can be ordered as one transfer set.",
+        },
+      },
+      {
+        heading: "Visibility standards: who owns the spec",
+        paragraphs: [
+          "High-visibility garments are specified against standards — EN ISO 20471 in the EU and ANSI/ISEA 107 in North America are the ones buyers meet most often — and each defines minimum areas, placement and retroreflective performance for a garment class. The standard is owned by the garment, not by the transfer: a Class 2 jacket is certified as a complete product after manufacturing, so the garment maker confirms that the bands and graphics specified, in the widths and positions chosen, are compatible with the class the finished garment is sold under.",
+          "Our role in that conversation is concrete rather than regulatory: silver-grey reflective material that is durable under industrial laundering, transfers cut to the exact widths and shapes the garment pattern needs, and production that repeats the same specification across repeat orders. State the standard and garment class your programme is working to when you [sourcing from a Chinese factory](/resources/sourcing-custom-heat-transfers-from-china) — it shapes the material choice and the band widths before artwork starts, and it is the first question a good supplier asks.",
+        ],
+      },
+      {
+        heading: "Application and wash durability",
+        paragraphs: [
+          "Application is a standard heat-press step: time, temperature and pressure per the specification sheet for the material, with the placement confirmed on a first-off sample before the run. The [application guide](/resources/heat-transfer-application-guide) covers pressing practice, and the [heat press temperature chart](/resources/heat-press-temperature-chart) gives the starting settings per technology — a reflective transfer presses like a PU film of similar construction, with the carrier peeled after cooling unless the spec says otherwise.",
+          "Durability is measured the same way as every transfer: repeated domestic wash cycles with inspection for cracking, peeling, colour change and edge lifting. The industry baseline is 30 to 50 cycles, and the [durability article](/resources/heat-transfer-durability) explains how a transfer is actually evaluated. Silver-grey reflective for workwear is specified for industrial laundering on top of the domestic baseline, because hi-vis garments in uniform programmes are washed commercially on a schedule — say so at specification time and the material grade follows.",
+        ],
+      },
+      {
+        heading: "Designing reflective artwork",
+        paragraphs: [
+          "Reflective artwork is produced like any transfer — vector files for logos and lettering, with the finish chosen per element. Design with the two viewing conditions in mind: what the graphic reads as in daylight (a silver mark, a coloured logo, a high-gloss badge) and what it returns at night (a bright silhouette of the same shape). Thin strokes disappear in a headlight beam, so keep lettering and logo strokes above the minimum widths on the spec sheet; fine detail belongs in the non-reflective elements printed alongside.",
+          "Placement follows the [placement guide](/resources/heat-transfer-placement-guide) with one addition: reflective graphics work hardest on the parts of the body that face oncoming light — chest, back, sleeves and the trailing shoulder — so a logo that sits on a side panel or hem is branding, not visibility. Bands stay clear of seams, zips and vents, because a transfer pressed across a seam will not adhere evenly and the edge will lift.",
+        ],
+        image: {
+          src: "/images/industry-workwear.jpg",
+          alt: "Orange hi-vis work jacket with silver reflective tape running over the shoulders and across the chest, and an embroidered company logo patch on the chest pocket",
+          caption:
+            "Bands carry the visibility; the logo carries the brand. Specifying both as transfers keeps the decoration a single press step.",
+        },
+      },
+      {
+        heading: "Ordering reflective transfers",
+        paragraphs: [
+          "Reflective programmes typically start at 100 to 500 pieces per design depending on the finish and the shape complexity, with repeat designs re-produced at no additional tooling cost. Sampling takes 5 to 10 days and bulk production 10 to 25 days depending on technology and quantity; a sampled bulk order then takes roughly 7 to 10 business days to produce. Send vector artwork with the dimensions, the garment fabric and the wash regime the garment will see, and the specification sheet that comes back states the material, the press settings and the expected wash performance.",
+          "The full production workflow — MOQ, sampling discipline, QC and shipping — is covered in the [sourcing guide](/resources/sourcing-custom-heat-transfers-from-china), and comparisons between the decoration technologies are in [screen printing vs heat transfer](/resources/screen-printing-vs-heat-transfer). Ready to specify a run? Send the artwork and quantities through [request a quote](/get-a-quote) or [contact the factory](/contact).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Will a reflective transfer survive industrial washing?",
+        a: "The silver-grey workwear grade is specified for industrial laundering on top of the domestic baseline of 30 to 50 wash cycles. State the wash regime the garment will see when you order — uniform programmes washed commercially on a schedule are the case the workwear grade is built for, and durability is verified by inspection for cracking, peeling and edge lifting across the cycle count.",
+      },
+      {
+        q: "Does a reflective transfer satisfy EN ISO 20471 or ANSI 107 on its own?",
+        a: "No — the standard is owned by the finished garment, not by the decoration. The transfer supplies the retroreflective material in the widths and positions the garment pattern needs, and the garment maker confirms the specification against the class the finished garment is certified under. State the standard and class when ordering so band widths and placement are specified correctly from the start.",
+      },
+      {
+        q: "What is the difference between silver-grey, high-gloss and rainbow reflective?",
+        a: "Silver-grey is the safety classic with industrial-laundering durability for workwear; high-gloss is a brighter, mirror-like premium finish for running and outdoor apparel; multi-color holds a printed daytime colour and gains night visibility; rainbow shifts colour with the angle and flashes multicolour under light — the fashion choice for streetwear and limited drops.",
+      },
+      {
+        q: "What are the MOQ and lead times?",
+        a: "Reflective programmes typically start at 100 to 500 pieces per design depending on finish and shape complexity, with repeat designs carrying no additional tooling cost. Samples take 5 to 10 days and bulk production 10 to 25 days depending on technology and quantity.",
+      },
+      {
+        q: "Can the logo keep its brand colour in daylight?",
+        a: "Yes — that is exactly what multi-color reflective is for: the logo reads in its printed colour in daylight and returns light at night. Rainbow reflective adds an angle-dependent colour shift, while silver-grey and high-gloss read as metallic silver graphics in daylight.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -1445,7 +1551,20 @@ export async function generateMetadata({
                     "dtf transfer placement",
                     "custom heat transfer manufacturer China",
                   ]
-                : [
+                : resource.slug === "reflective-heat-transfers-guide"
+                  ? [
+                      "reflective heat transfers",
+                      "reflective heat transfer for workwear",
+                      "silver reflective transfer",
+                      "rainbow reflective transfer",
+                      "multi color reflective transfer",
+                      "high gloss reflective transfer",
+                      "reflective logo transfer hi-vis",
+                      "reflective transfers for running apparel",
+                      "reflective transfer wash durability",
+                      "custom reflective transfer manufacturer China",
+                    ]
+                  : [
                   `${resource.name.toLowerCase()}`,
                   "custom heat transfer guide",
                   "garment decoration guide",
@@ -1545,6 +1664,21 @@ export async function generateMetadata({
                   },
                 ],
               }
+          : resource.slug === "reflective-heat-transfers-guide"
+            ? {
+                type: "article",
+                title: resource.name,
+                description: resource.tagline,
+                url: `${SITE_URL}/resources/${resource.slug}`,
+                images: [
+                  {
+                    url: `${SITE_URL}/images/tech-reflective.jpg`,
+                    width: 2240,
+                    height: 1680,
+                    alt: "Close-up of navy blue workwear fabric carrying a silver reflective band across the seam and a silver reflective geometric logo, both returning a bright highlight under a directed light source",
+                  },
+                ],
+              }
             : undefined,
   };
 }
@@ -1582,7 +1716,9 @@ export default async function ResourcePage({
             ? "/resources/custom-rhinestone-cover.jpg"
             : resource.slug === "screen-printing-vs-heat-transfer"
               ? "/resources/branding-methods-cover.jpg"
-              : undefined,
+              : resource.slug === "reflective-heat-transfers-guide"
+                ? "/images/tech-reflective.jpg"
+                : undefined,
     authorName: "ChinaRhinestone Production Team",
     datePublished:
       resource.slug === "rhinestone-sizes-chart"
@@ -1595,7 +1731,9 @@ export default async function ResourcePage({
               ? "2026-12-10"
               : resource.slug === "heat-transfer-placement-guide"
                 ? "2026-12-17"
-                : "2026-09-23",
+                : resource.slug === "reflective-heat-transfers-guide"
+                  ? "2026-12-22"
+                  : "2026-09-23",
     dateModified:
       resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"

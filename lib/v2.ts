@@ -1159,6 +1159,19 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Where and how large to place rhinestone, silicone and DTF transfers — standard chest, back, sleeve and cap placements, and size guidance by garment type.",
   },
+  {
+    /* Long-tail: hi-vis decoration buyers type this verbatim — workwear
+     * manufacturers, running/cycling brands and streetwear labels. Owns
+     * the "reflective heat transfers", "reflective transfer for workwear"
+     * and "rainbow reflective" SERPs. Deep-links into the reflective
+     * family and its four finish pages (silver-grey, multi-color,
+     * high-gloss, rainbow). */
+    slug: "reflective-heat-transfers-guide",
+    name: "Reflective Heat Transfers: Safety, Workwear and Night-Visibility Guide",
+    category: "Guides",
+    tagline:
+      "How reflective heat transfers work and how to specify them — silver-grey, multi-color, high-gloss and rainbow finishes, visibility standards ownership, application, wash durability, MOQ and lead times.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */
