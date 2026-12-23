@@ -222,6 +222,8 @@ export default function HomePage() {
                   <img
                     src={t.image}
                     alt={t.name}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                   {t.hasDesignerTool && (
@@ -302,6 +304,8 @@ export default function HomePage() {
                     <img
                       src={i.image}
                       alt={i.name}
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                     />
                   </div>
@@ -464,6 +468,8 @@ export default function HomePage() {
               <img
                 src="/images/industry-garment.jpg"
                 alt="Apparel production with custom heat transfer branding"
+                loading="lazy"
+                decoding="async"
                 className="aspect-[4/3] w-full object-cover"
               />
             </div>
