@@ -1172,6 +1172,17 @@ export const RESOURCES: Resource[] = [
     tagline:
       "How reflective heat transfers work and how to specify them — silver-grey, multi-color, high-gloss and rainbow finishes, visibility standards ownership, application, wash durability, MOQ and lead times.",
   },
+  {
+    /* Pricing cluster: buyers comparing quotes type cost/MOQ verbatim.
+     * Pairs with the sizes chart (stone size → count → price) and the
+     * designer tool (live stone count), funnels into rhinestone product
+     * family and the sourcing guide. */
+    slug: "custom-rhinestone-transfer-pricing-guide",
+    name: "Custom Rhinestone Transfer Pricing: Cost & MOQ Guide",
+    category: "Guides",
+    tagline:
+      "What a rhinestone transfer quote is made of — stone count, size, grade, setup and quantity — and how to compare factory quotes line by line.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */

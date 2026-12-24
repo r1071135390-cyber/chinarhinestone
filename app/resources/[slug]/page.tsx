@@ -1452,6 +1452,78 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  "custom-rhinestone-transfer-pricing-guide": {
+    intro:
+      "Two rhinestone transfer quotes for the same logo can differ by 30% or more, and both factories can be right — they are pricing different stone counts, different stone grades or different assumptions about setup. Unlike printed transfers, a rhinestone design is a physical assembly: every stone is picked, placed and heat-pressed, so the price is driven by count and size rather than by colour. This guide breaks a quote into its levers so you can see where the money goes, and how to brief a factory so the numbers you get back are comparable.",
+    sections: [
+      {
+        heading: "What a Rhinestone Transfer Quote Is Made Of",
+        paragraphs: [
+          "A rhinestone quote is built from four parts. Stone count and size dominate — every stone is placed individually into the template, so a design with 800 SS10 stones costs more to produce than one with 200 SS16 stones, even though the SS10s are smaller. Material comes next: the stone grade (our China A-grade and B-grade clear and colour stones, with AB and specialty finishes at a premium), the backing carrier film, and the adhesive. Setup is the third part — the stone template and production file are built once per design. Quantity is the fourth, because setup amortises across the run.",
+        ],
+        bullets: [
+          "Stone count — the single biggest driver; count scales with design area and stone density",
+          "Stone size and grade — SS sizes from 2.0 mm (SS6) to 7.0 mm (SS34); A-grade stones cost more than B-grade",
+          "Colour and finish — clear crystals are the baseline; AB coating, colours and specialty stones add per-stone cost",
+          "Setup and template — one-time per design; repeats of the same design carry no new tooling",
+        ],
+      },
+      {
+        heading: "Stone Count and Size: the Two Levers That Move Everything",
+        paragraphs: [
+          "The same logo can be produced at a fraction of the stone count by stepping up one size — a design drawn in SS10 might halve its count when redrawn in SS16, because larger stones cover the same area with fewer pieces. The trade-off is detail: smaller stones read finer, larger stones read bolder. This is a design-stage decision, not a pricing-stage one, which is why we recommend settling size before you collect quotes. Our [rhinestone sizes chart](/resources/rhinestone-sizes-chart) maps every SS size to millimetres and its typical garment application, and the [free rhinestone designer tool](/designer) shows the stone count of your design live as you draw — if you have not built your artwork yet, start there and you will brief the factory with a count they can quote directly.",
+        ],
+      },
+      {
+        heading: "Setup, Sampling and Repeat Orders",
+        paragraphs: [
+          "Each new design needs a stone template and production file built before anything is pressed — that setup is quoted once, and repeat orders of the same design reuse it with no new tooling. Samples take 5 to 10 days so you can approve stone grade, adhesive and layout on your own garment fabric before releasing bulk; bulk production runs 10 to 25 days depending on quantity and finish. For the full production workflow — sampling discipline, QC and shipping — see the [sourcing guide](/resources/sourcing-custom-heat-transfers-from-china).",
+        ],
+      },
+      {
+        heading: "Quantity: Where the Price Curve Flattens",
+        paragraphs: [
+          "Rhinestone programmes typically start at 100 to 500 pieces per design depending on stone count and finish complexity. Below that range the template setup dominates the unit price; past it, the curve flattens because placement labour — not setup — becomes the cost driver, and it scales with count, not volume. Mixing designs in one order does not help the way it does with printed transfers, since each design carries its own template; consolidating sizes of the same design across a squad or product line is the better lever.",
+        ],
+      },
+      {
+        heading: "How to Compare Two Rhinestone Quotes",
+        paragraphs: [
+          "Rhinestone quotes are only comparable if the specification is identical. Before comparing, make both factories confirm the same five lines:",
+        ],
+        bullets: [
+          "Stone count and size — an 800-stone SS10 quote against a 400-stone SS16 quote is not a price gap, it is two different logos",
+          "Stone grade — A-grade versus B-grade, and whether AB or colour stones carry a per-stone premium",
+          "Adhesive and backing — the transfer should press and wash to your stated cycle count on your fabric",
+          "Sample terms — charged or free, and whether the fee credits against bulk",
+          "Lead time in writing — sampling days and bulk days, with the deposit trigger",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is the MOQ for custom rhinestone transfers?",
+        a: "Rhinestone programmes typically start at 100 to 500 pieces per design depending on stone count and finish complexity. Repeat orders of an approved design reuse the template with no new tooling cost.",
+      },
+      {
+        q: "Why do two quotes for the same logo differ so much?",
+        a: "Usually the stone count or size differs — the same logo redrawn one SS size up can halve its stone count — or the stone grade differs between A-grade and B-grade. Confirm count, size and grade line by line before comparing prices.",
+      },
+      {
+        q: "Do AB and colour stones cost more than clear crystals?",
+        a: "Yes — AB coating, colour stones and specialty finishes carry a per-stone premium over the clear crystal baseline. Clear A-grade stones are the workhorse for most logos; AB is the high end for dance and stage wear.",
+      },
+      {
+        q: "How can I get an accurate quote before artwork exists?",
+        a: "Sketch the design in our free [rhinestone designer tool](/designer) — it shows the stone count live as you draw, and a brief carrying design size, stone size and count quotes cleanly. Alternatively send the logo file and target size, and we will propose a stone layout with a count to quote.",
+      },
+      {
+        q: "How long do sampling and bulk production take?",
+        a: "Samples take 5 to 10 days and bulk production 10 to 25 days depending on quantity and finish. Approve the sample on your own garment fabric before releasing bulk.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -1470,7 +1542,19 @@ export async function generateMetadata({
     title: `${resource.name} | ChinaRhinestone`,
     description: `${resource.tagline} Guidance for garment manufacturers sourcing custom heat transfers from China.`,
     keywords:
-      resource.slug === "heat-press-temperature-chart"
+      resource.slug === "custom-rhinestone-transfer-pricing-guide"
+        ? [
+            "custom rhinestone transfer cost",
+            "rhinestone transfer pricing",
+            "how much do rhinestone transfers cost",
+            "rhinestone transfer MOQ",
+            "rhinestone heat transfer price per piece",
+            "custom rhinestone transfer manufacturer",
+            "rhinestone transfer wholesale price",
+            "stone count pricing rhinestone",
+            "custom heat transfer manufacturer China",
+          ]
+        : resource.slug === "heat-press-temperature-chart"
         ? [
             "heat press temperature chart",
             "heat press time and temperature for cotton",
@@ -1679,6 +1763,21 @@ export async function generateMetadata({
                   },
                 ],
               }
+          : resource.slug === "custom-rhinestone-transfer-pricing-guide"
+            ? {
+                type: "article",
+                title: resource.name,
+                description: resource.tagline,
+                url: `${SITE_URL}/resources/${resource.slug}`,
+                images: [
+                  {
+                    url: `${SITE_URL}/images/tech-rhinestone.jpg`,
+                    width: 2240,
+                    height: 1680,
+                    alt: "Sparkling rhinestone heat transfer with precisely placed crystal stones applied to a garment — stone layout, placement and size are fixed before production",
+                  },
+                ],
+              }
             : undefined,
   };
 }
@@ -1708,7 +1807,9 @@ export default async function ResourcePage({
     headline: resource.name,
     description: resource.tagline,
     image:
-      resource.slug === "heat-press-temperature-chart"
+      resource.slug === "custom-rhinestone-transfer-pricing-guide"
+        ? "/images/tech-rhinestone.jpg"
+        : resource.slug === "heat-press-temperature-chart"
         ? "/resources/heat-press-cover.jpg"
         : resource.slug === "rhinestone-sizes-chart"
           ? "/resources/rhinestone-sizes-cover.jpg"
@@ -1721,7 +1822,9 @@ export default async function ResourcePage({
                 : undefined,
     authorName: "ChinaRhinestone Production Team",
     datePublished:
-      resource.slug === "rhinestone-sizes-chart"
+      resource.slug === "custom-rhinestone-transfer-pricing-guide"
+        ? "2026-12-24"
+        : resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"
         : resource.slug === "how-to-make-custom-rhinestone-transfers"
           ? "2026-10-20"
@@ -1735,7 +1838,9 @@ export default async function ResourcePage({
                   ? "2026-12-22"
                   : "2026-09-23",
     dateModified:
-      resource.slug === "rhinestone-sizes-chart"
+      resource.slug === "custom-rhinestone-transfer-pricing-guide"
+        ? "2026-12-24"
+        : resource.slug === "rhinestone-sizes-chart"
         ? "2026-10-13"
         : resource.slug === "how-to-make-custom-rhinestone-transfers"
           ? "2026-10-20"
