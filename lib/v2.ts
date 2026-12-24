@@ -1040,7 +1040,7 @@ export const RESOURCES: Resource[] = [
     slug: "silicone-vs-pu",
     name: "Silicone vs PU Heat Transfers",
     category: "Comparisons & Insights",
-    tagline: "Comparing hand feel, durability, cost and application for two core technologies.",
+    tagline: "Silicone vs PU compared on feel, stretch, durability and cost.",
   },
   {
     slug: "best-heat-transfers-for-sportswear",
@@ -1101,7 +1101,7 @@ export const RESOURCES: Resource[] = [
     name: "Rhinestone Sizes Chart & SS Stone Size Guide",
     category: "Guides",
     tagline:
-      "What SS6, SS8, SS10, SS12, SS16, SS20 actually mean in millimetres and inches — and how to choose the right rhinestone size for your garment design.",
+      "SS6–SS34 stone sizes in mm and inches, with garment application for each size.",
   },
   {
     /* Long-tail: a high-intent B2B query — garment manufacturers,
