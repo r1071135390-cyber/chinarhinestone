@@ -145,9 +145,9 @@ export const TECHNOLOGIES: Technology[] = [
     slug: "dtf-heat-transfers",
     name: "DTF Heat Transfers",
     shortName: "DTF",
-    tagline: "Full-color digital transfers with photo-quality detail — unlimited colors, no color separation, ideal for multi-color and photographic designs.",
+    tagline: "Full-color DTF transfers: unlimited colors, photo detail, soft stretch finish.",
     description:
-      "Full-color digital transfers with photo-quality detail — unlimited colors, no color separation, ideal for multi-color and photographic designs.",
+      "Full-color DTF transfers: unlimited colors, photo detail, soft stretch finish.",
     features: [
       "Unlimited colors, photo-quality detail",
       "No color separation required",
@@ -433,7 +433,7 @@ export const TECHNOLOGIES: Technology[] = [
     name: "High-Density 3D Silicone",
     shortName: "HD 3D Silicone",
     tagline:
-      "Our thickest, densest silicone — maximum 3D impact for premium and athletic brands.",
+      "Thickest HD 3D silicone — 1.5-2.5mm raised impact for premium apparel.",
     description:
       "HD 3D Silicone is our flagship thickness (typical 1.5 – 2.5mm). It produces the most dramatic raised effect and the heaviest hand feel — the substantial look you see on premium athletic wear and luxury streetwear labels. Choose this when dimensional impact and a solid feel under the fingers matter more than cost. Pricier than 3D Thick due to higher material use.",
     features: [
@@ -1022,7 +1022,7 @@ export const RESOURCES: Resource[] = [
     slug: "fabric-compatibility",
     name: "Fabric Compatibility Guide",
     category: "Guides",
-    tagline: "How fabric composition affects transfer technology selection.",
+    tagline: "Fabric compatibility for rhinestone, silicone and DTF transfers — full chart.",
   },
   {
     slug: "artwork-guidelines",
@@ -1052,7 +1052,7 @@ export const RESOURCES: Resource[] = [
     slug: "heat-transfer-durability",
     name: "Heat Transfer Durability",
     category: "Comparisons & Insights",
-    tagline: "Wash testing and durability expectations by technology.",
+    tagline: "Wash-test durability for heat transfers: cycles, methods and pass criteria.",
   },
   {
     /* Long-tail: a high-intent search query garment manufacturers type
@@ -1087,7 +1087,7 @@ export const RESOURCES: Resource[] = [
     name: "Heat Press Temperature & Time Chart",
     category: "Guides",
     tagline:
-      "Exact heat press temperature, time and pressure settings for every transfer material we produce — cotton, polyester, nylon, spandex, leather and performance fabrics.",
+      "Heat press temperature, time and pressure settings by fabric and material.",
   },
   {
     /* Long-tail: SS size selection is the most-asked B2B question
