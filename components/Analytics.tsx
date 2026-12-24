@@ -25,6 +25,11 @@ document.addEventListener('click', function (event) {
   if (link) {
     gtag('event', 'whatsapp_click', { link_url: link.href });
   }
+}, true);
+document.addEventListener('submit', function (event) {
+  if (event.target && event.target.tagName === 'FORM') {
+    gtag('event', 'form_submit', { form_destination: event.target.action || '' });
+  }
 }, true);`}
       </Script>
     </>
