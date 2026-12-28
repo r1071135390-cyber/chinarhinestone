@@ -1183,6 +1183,13 @@ export const RESOURCES: Resource[] = [
     tagline:
       "What a rhinestone transfer quote is made of — stone count, size, grade, setup and quantity — and how to compare factory quotes line by line.",
   },
+  {
+    slug: "glitter-heat-transfers-guide",
+    name: "Glitter Heat Transfers Guide",
+    category: "Guides",
+    tagline:
+      "How glitter and holographic heat transfers are built, where the sparkle finish earns its place on garments, application, wash durability, MOQ and lead times.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */

@@ -1524,6 +1524,85 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  "glitter-heat-transfers-guide": {
+    intro:
+      "Glitter heat transfers pack thousands of metal flakes under a clear adhesive layer, so the logo reads as a solid sparkling surface instead of individual stones or a flat print — the finish between a rhinestone program and a standard PU transfer on both cost and visual weight. This guide covers how the glitter effect is built, the two finishes in the family, where glitter earns its place on garments, application and wash durability, and what happens between artwork approval and delivery.",
+    sections: [
+      {
+        heading: "How a glitter transfer is built",
+        paragraphs: [
+          "A glitter transfer is a printed transfer carrying a layer of metal-flake glitter film: the artwork is cut or printed in the glitter material, laminated under a clear binder, and mounted on a carrier film. Pressed onto a garment, the flakes sit sealed under the adhesive, so the decoration reads as a continuous sparkling surface that moves with the fabric. Unlike loose glitter — which sheds into the wash and onto everything else — the flakes in a glitter transfer are fully encapsulated, and nothing transfers onto the wearer or the washing machine.",
+          "The production route is the same as every transfer technology: the decoration is manufactured on our carrier film first, then applied to the finished garment with a heat press in one step. That separates decoration production from garment production — your sewing line keeps moving, and branding becomes a fast final operation. The [glitter heat transfers](/heat-transfers/glitter-heat-transfers) family page shows the range; this article walks through choosing and specifying it.",
+        ],
+        image: {
+          src: "/images/tech-glitter.jpg",
+          alt: "Close-up of a silver glitter heat transfer cut in a rounded shield shape, applied to a black mesh sportswear fabric — thousands of metal flakes sealed under a clear binder sparkle against the dark knit",
+          caption:
+            "Silver glitter on black mesh — the flakes are sealed under a clear adhesive, so nothing sheds and the surface survives repeated washing.",
+        },
+      },
+      {
+        heading: "The two finishes: classic glitter and holographic",
+        paragraphs: [
+          "The family splits into two finishes, and the choice is really a choice about how the sparkle behaves:",
+        ],
+        bullets: [
+          "Classic glitter — uniform metal flakes in one tone (silver, gold, or a colour flake), reading as a solid shimmering graphic from a distance and a textured flake field up close. This is the workhorse for logos, lettering and team numbers. [Glitter heat transfers](/heat-transfers/glitter-heat-transfers) carry the specification detail.",
+          "Holographic glitter — flakes coated with a holographic layer that shifts hue with the viewing angle, so a silver logo flashes rainbow as the wearer moves. A fashion statement aimed at streetwear, dance and stage wear. [Holographic glitter transfers](/heat-transfers/glitter-holographic) carry the effect detail.",
+        ],
+      },
+      {
+        heading: "Where glitter transfers earn their place",
+        paragraphs: [
+          "Dance, cheer and stage wear is the anchor market. Costumes and performance programmes buy glitter because it reads bright under stage lighting at a fraction of a rhinestone program's cost, and it covers large areas — a full chest graphic, a team name across the back — where stone count pricing would explode. Squad numbers and letters cut from glitter film are the standard solution for dance teams and spirit wear.",
+          "Sportswear and teamwear buy glitter as an accent: a glitter mark alongside printed panels, a sparkle outline around a club crest, or numbers that pop under arena lighting. Fashion retail uses it differently — glitter is a seasonal statement that turns a basic garment into a limited drop, and holographic finishes photograph exactly the way streetwear collections want. Promotional programmes complete the picture: glitter logos survive the wash where a foil print does not, which is why events and merch runs order them.",
+        ],
+      },
+      {
+        heading: "Application and wash durability",
+        paragraphs: [
+          "Application is a standard heat-press step: time, temperature and pressure per the specification sheet for the material, with the carrier peeled after cooling unless the spec says otherwise. The [application guide](/resources/heat-transfer-application-guide) covers pressing practice, and the [heat press temperature chart](/resources/heat-press-temperature-chart) gives the starting settings per technology. Press glitter onto the garment fabric you will actually ship — the same transfer reads differently on smooth cotton than on mesh or fleece — and confirm the first-off garment before the run.",
+          "Durability is measured the same way as every transfer: repeated domestic wash cycles with inspection for cracking, peeling, colour change and edge lifting. The industry baseline is 30 to 50 cycles, and the [durability article](/resources/heat-transfer-durability) explains how a transfer is actually evaluated. Two care rules protect glitter specifically: turn garments inside out before washing, and skip high-heat tumble drying, which softens the binder layer and dulls the flakes.",
+        ],
+      },
+      {
+        heading: "Designing glitter artwork",
+        paragraphs: [
+          "Glitter artwork is produced like any transfer — vector files for logos and lettering — but the material rewards bold shapes. The sparkle effect averages over the flake field, so fine detail and hairline strokes read muddy: keep lettering above roughly 10 mm, favour solid silhouettes over intricate outlines, and let printed or rhinestone elements carry the fine detail alongside the glitter fill. Classic glitter supplies the tone; holographic adds the angle-dependent colour shift without changing the artwork.",
+          "Placement follows the [placement guide](/resources/heat-transfer-placement-guide). Glitter pairs naturally with other technologies on one garment — a glitter number under a rhinestone outline, or a glitter wordmark beside printed panels — and mixed-technology orders are assembled as separate transfers pressed in sequence, each on its own specification sheet.",
+        ],
+      },
+      {
+        heading: "Ordering glitter transfers",
+        paragraphs: [
+          "Glitter programmes typically start at 100 to 500 pieces per design depending on size and shape complexity, with repeat designs re-produced at no additional tooling cost. Sampling takes 5 to 10 days and bulk production 10 to 25 days depending on quantity and finish; send vector artwork with the dimensions and the garment fabric, and the specification sheet that comes back states the material, the press settings and the expected wash performance. The full production workflow — MOQ, sampling discipline, QC and shipping — is covered in the [sourcing guide](/resources/sourcing-custom-heat-transfers-from-china), and comparisons between the decoration technologies are in [screen printing vs heat transfer](/resources/screen-printing-vs-heat-transfer). Ready to specify a run? Send the artwork and quantities through [request a quote](/get-a-quote) or [contact the factory](/contact).",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Does glitter transfer shed or wash off?",
+        a: "No — the metal flakes are fully encapsulated under a clear adhesive layer, unlike loose glitter. Garments wash normally with the inside-out rule and no high-heat tumble drying, and the surface is inspected for edge lifting and dulling across the 30 to 50 cycle durability baseline.",
+      },
+      {
+        q: "How does glitter compare with rhinestones for stage wear?",
+        a: "Glitter covers large areas at a fraction of the cost — a rhinestone program prices per stone, so a full chest graphic in stones can cost several times a glitter equivalent. Rhinestones read as individual points of light and carry the premium end; glitter reads as a continuous shimmer and carries the volume end. Many stage programmes combine both on one garment.",
+      },
+      {
+        q: "What is the difference between classic glitter and holographic?",
+        a: "Classic glitter carries uniform metal flakes in one tone — silver, gold or a colour — and reads as a solid shimmering graphic. Holographic adds a coating that shifts hue with the viewing angle, flashing rainbow as the wearer moves; the artwork and production process are the same, only the flake coating differs.",
+      },
+      {
+        q: "What are the MOQ and lead times?",
+        a: "Glitter programmes typically start at 100 to 500 pieces per design depending on size and shape complexity, with repeat designs carrying no additional tooling cost. Samples take 5 to 10 days and bulk production 10 to 25 days depending on quantity and finish.",
+      },
+      {
+        q: "Can glitter be combined with rhinestones or printed transfers on one garment?",
+        a: "Yes — mixed-technology decoration is routine. Each element is produced as its own transfer with its own specification sheet, and the transfers are pressed in sequence on the same garment, so a glitter number can sit under a rhinestone outline or beside printed panels in one production step.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -1647,6 +1726,18 @@ export async function generateMetadata({
                       "reflective transfers for running apparel",
                       "reflective transfer wash durability",
                       "custom reflective transfer manufacturer China",
+                    ]
+                  : resource.slug === "glitter-heat-transfers-guide"
+                  ? [
+                      "glitter heat transfers",
+                      "glitter heat transfer vinyl",
+                      "holographic glitter transfer",
+                      "glitter transfer for sportswear",
+                      "glitter logo heat transfer",
+                      "glitter transfers for dance costumes",
+                      "sparkle heat transfer",
+                      "glitter transfer wash durability",
+                      "custom glitter transfer manufacturer China",
                     ]
                   : [
                   `${resource.name.toLowerCase()}`,
@@ -1778,6 +1869,21 @@ export async function generateMetadata({
                   },
                 ],
               }
+          : resource.slug === "glitter-heat-transfers-guide"
+            ? {
+                type: "article",
+                title: resource.name,
+                description: resource.tagline,
+                url: `${SITE_URL}/resources/${resource.slug}`,
+                images: [
+                  {
+                    url: `${SITE_URL}/images/tech-glitter.jpg`,
+                    width: 2240,
+                    height: 1680,
+                    alt: "Close-up of a silver glitter heat transfer cut in a rounded shield shape, applied to a black mesh sportswear fabric — thousands of metal flakes sealed under a clear binder sparkle against the dark knit",
+                  },
+                ],
+              }
             : undefined,
   };
 }
@@ -1819,7 +1925,9 @@ export default async function ResourcePage({
               ? "/resources/branding-methods-cover.jpg"
               : resource.slug === "reflective-heat-transfers-guide"
                 ? "/images/tech-reflective.jpg"
-                : undefined,
+                : resource.slug === "glitter-heat-transfers-guide"
+                  ? "/images/tech-glitter.jpg"
+                  : undefined,
     authorName: "ChinaRhinestone Production Team",
     datePublished:
       resource.slug === "custom-rhinestone-transfer-pricing-guide"
@@ -1836,7 +1944,9 @@ export default async function ResourcePage({
                 ? "2026-12-17"
                 : resource.slug === "reflective-heat-transfers-guide"
                   ? "2026-12-22"
-                  : "2026-09-23",
+                  : resource.slug === "glitter-heat-transfers-guide"
+                    ? "2026-12-28"
+                    : "2026-09-23",
     dateModified:
       resource.slug === "custom-rhinestone-transfer-pricing-guide"
         ? "2026-12-24"
@@ -1850,7 +1960,11 @@ export default async function ResourcePage({
               ? "2026-12-10"
               : resource.slug === "heat-transfer-placement-guide"
                 ? "2026-12-17"
-                : "2026-09-23",
+                : resource.slug === "reflective-heat-transfers-guide"
+                  ? "2026-12-22"
+                  : resource.slug === "glitter-heat-transfers-guide"
+                    ? "2026-12-28"
+                    : "2026-09-23",
   });
 
   const breadcrumbSchema = {
