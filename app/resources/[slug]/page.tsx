@@ -1603,6 +1603,103 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  /* ── Long-tail: DTF vs rhinestone for sportswear ───────── */
+  "dtf-vs-rhinestone-sportswear": {
+    intro:
+      "Rhinestone and DTF transfers solve different problems on sportswear. Rhinestones deliver glass-crystal sparkle and a raised, premium texture that reads from across the arena; DTF delivers unlimited colors and photographic detail with a soft, stretchy finish. Both press onto polyester performance knits and both wash well when matched to the fabric. The choice comes down to the look the program wants, the artwork type and the budget — this comparison walks through each factor with the practical numbers behind an order.",
+    sections: [
+      {
+        heading: "The Short Answer",
+        bullets: [
+          "Choose rhinestones when the design is the garment's focal point — sparkle, mascot motifs, premium teamwear and dance or cheer programs",
+          "Choose DTF when the artwork is colorful, photographic or fine-detailed — gradients, full-color logos, sponsor artwork and player-identity graphics",
+          "Both apply to polyester knits with a heat press; both survive repeated washing when matched to the fabric and applied to spec",
+          "Neither locks out the other: the two technologies are routinely combined on one garment, pressed in sequence",
+        ],
+      },
+      {
+        heading: "What Each Technology Actually Is",
+        paragraphs: [
+          "A rhinestone transfer is a matrix of faceted glass stones pre-positioned on a carrier film and heat-pressed onto the garment — the stones arrive already glued in the design's exact layout. Color comes from the stones themselves, matched from our 32-color universal stone library, and size from the SS scale (see the [rhinestone sizes chart](/resources/rhinestone-sizes-chart) for SS6 to SS34 in millimetres). The design is literally built point by point, which is what gives rhinestones their distinctive sparkle and dimensional hand feel.",
+          "A DTF transfer is a full-color digital print on film with a hot-melt adhesive, pressed flat onto the garment. It reproduces unlimited colors, gradients and photographic detail in one press, with a soft, stretchy finish that flexes with performance knits. On dyed polyester, the polyester-specific DTF line is engineered with an anti-sublimation layer so the fabric's own dyes do not bleed into the print.",
+        ],
+      },
+      {
+        heading: "Side-by-Side Comparison",
+        table: {
+          caption: "Rhinestone vs DTF transfers for sportswear programs",
+          headers: ["Factor", "Rhinestone", "DTF"],
+          rows: [
+            ["Look", "Faceted glass sparkle, raised texture, reads from distance", "Flat full-color print; photographic and gradient detail"],
+            ["Color handling", "32-color stone library, matched stone by stone", "Unlimited CMYK colors in one press"],
+            ["Hand feel", "Dimensional — you feel every stone", "Soft, thin, stretches with the fabric"],
+            ["Best fabrics", "Polyester knits, mesh, cotton and blends", "Cotton, polyester and blends; polyester-specific film for dyed PET"],
+            ["Durability", "Stone retention depends on placement, fabric and care; wash testing confirms each program", "Very good on knits when applied to spec; validated on the 30–50 cycle baseline"],
+            ["Artwork input", "Vector or template-based; design priced by stone count and size", "Vector or 300 dpi raster; artwork printed as-is"],
+            ["MOQ", "Typically 100–500 pieces per design", "Runs lower than rhinestone; custom transfers start from 50 pieces"],
+            ["Sampling / bulk", "5–10 days sampling; 10–25 days bulk by technology and quantity", "Same factory schedule — 5–10 days sampling; 10–25 days bulk"],
+          ],
+        },
+      },
+      {
+        heading: "How Each Performs on Sportswear Fabrics",
+        paragraphs: [
+          "Sportswear is the demanding end of the transfer world: performance knits stretch, wick and wash hot. Rhinestone programs on stretch fabrics work — stone layouts are designed so the matrix flexes with the knit — but placement matters, and a stretch-rated adhesive is confirmed during sampling. Check the [fabric compatibility guide](/resources/fabric-compatibility) before sampling on performance knits or spandex.",
+          "DTF is the more forgiving substrate technology: it bonds across cotton, polyester and blends, and the soft finish sits comfortably on compression tops and lightweight meshes. On deeply colored or sublimated polyester, the anti-sublimation film is the deciding detail — standard films can pick up the garment's dye over time, and the polyester-specific line exists precisely for that program.",
+        ],
+      },
+      {
+        heading: "Durability in Real Wash Cycles",
+        paragraphs: [
+          "The durability baseline for transfers is 30 to 50 domestic wash cycles followed by inspection for cracking, peeling, color change and edge lifting. On that baseline: DTF holds color and adhesion very well on knits when applied at the specified temperature and pressure; rhinestone programs are validated per placement — stones anchored on stable panels survive the full baseline, while stones across high-flex zones need the adhesive grade confirmed on the actual fabric.",
+          "Most transfer failures are application failures, not material failures — under-temperature pressing and high-heat tumble drying shorten the life of both technologies. The wash-test discipline behind these numbers is covered in the [heat transfer durability guide](/resources/heat-transfer-durability), and the per-garment recommendations sit in [best heat transfers for sportswear](/resources/best-heat-transfers-for-sportswear).",
+        ],
+      },
+      {
+        heading: "Artwork and Design Constraints",
+        paragraphs: [
+          "Rhinestone artwork is constrained by the stone matrix: the design resolves into individual stones, so fine hairline detail does not reproduce — bold motifs, letters and outlines do. Our free online design tool builds the layout live, prices the stone count as you design and recolors from the 32-color library, which is the fastest path from idea to a pressable transfer on the [rhinestone heat transfers](/heat-transfers/rhinestone-heat-transfers) family page.",
+          "DTF artwork has almost no constraints: send vector or 300 dpi raster at true print size and the transfer reproduces it, including photographic imagery and color blends that no stone matrix can render. The trade is the reverse of rhinestones — no sparkle, no dimension, just a clean flat graphic with a soft hand.",
+        ],
+      },
+      {
+        heading: "MOQ, Sampling and Lead Time",
+        paragraphs: [
+          "MOQs differ in the buyer's favor depending on direction. Custom heat transfers are produced from 50 pieces per design; rhinestone, silicone and reflective programs typically start at 100 to 500 pieces depending on size and complexity, while DTF can run lower — which makes DTF the natural entry point for small test runs and rhinestone the commitment technology for season programs. How a rhinestone quote is built, stone by stone, is covered in the [rhinestone pricing guide](/resources/custom-rhinestone-transfer-pricing-guide).",
+          "Sampling takes 5 to 10 days and bulk production 10 to 25 days depending on technology and quantity for both technologies. Send artwork at final size with the garment fabric noted, and the specification sheet that comes back states the press settings, the adhesive or film grade, and the expected wash performance.",
+        ],
+      },
+      {
+        heading: "The Decision Framework",
+        bullets: [
+          "The brief says sparkle, premium or dance-and-cheer — rhinestones, starting from the [rhinestone sizes chart](/resources/rhinestone-sizes-chart) to pick the SS grade",
+          "The brief says photographic, full-color or sponsor artwork — DTF, on the [DTF heat transfers](/heat-transfers/dtf-heat-transfers) family",
+          "Both on one garment — routine: transfers are produced separately and pressed in sequence",
+          "Small test run first — DTF, with its lower per-design minimum",
+          "Ready to specify — send artwork and quantities through [request a quote](/get-a-quote) or [contact the factory](/contact)",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Which lasts longer on sportswear, DTF or rhinestone?",
+        a: "Both clear the 30–50 wash-cycle baseline when applied to spec. DTF holds color and adhesion very well on knits; rhinestone durability depends on placement and adhesive grade, confirmed by wash testing on the actual fabric before bulk production.",
+      },
+      {
+        q: "Can rhinestone and DTF transfers be combined on one garment?",
+        a: "Yes — mixed-technology decoration is routine. Each element is produced as its own transfer and the transfers are pressed in sequence, so a DTF graphic can sit beside a rhinestone crest or number on the same jersey.",
+      },
+      {
+        q: "What are the MOQs for DTF and rhinestone transfers?",
+        a: "Custom heat transfers are produced from 50 pieces per design. Rhinestone programs typically start at 100–500 pieces depending on size and complexity, while DTF runs lower — making it the natural choice for small test runs.",
+      },
+      {
+        q: "Do rhinestone transfers work on stretch polyester?",
+        a: "Yes, with placement care. Stone matrices are designed to flex with performance knits, and a stretch-rated adhesive is confirmed during sampling on your actual fabric before any bulk order is produced.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -1946,7 +2043,9 @@ export default async function ResourcePage({
                   ? "2026-12-22"
                   : resource.slug === "glitter-heat-transfers-guide"
                     ? "2026-12-28"
-                    : "2026-09-23",
+                    : resource.slug === "dtf-vs-rhinestone-sportswear"
+                      ? "2026-12-30"
+                      : "2026-09-23",
     dateModified:
       resource.slug === "custom-rhinestone-transfer-pricing-guide"
         ? "2026-12-24"
@@ -1964,7 +2063,9 @@ export default async function ResourcePage({
                   ? "2026-12-22"
                   : resource.slug === "glitter-heat-transfers-guide"
                     ? "2026-12-28"
-                    : "2026-09-23",
+                    : resource.slug === "dtf-vs-rhinestone-sportswear"
+                      ? "2026-12-30"
+                      : "2026-09-23",
   });
 
   const breadcrumbSchema = {
