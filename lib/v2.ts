@@ -1190,6 +1190,19 @@ export const RESOURCES: Resource[] = [
     tagline:
       "How glitter and holographic heat transfers are built, where the sparkle finish earns its place on garments, application, wash durability, MOQ and lead times.",
   },
+  {
+    /* Long-tail: the head-to-head every teamwear and sportswear maker runs
+     * when the brief says "premium" and the budget says "volume". Owns the
+     * "DTF vs rhinestone" and "rhinestone vs printed transfers for
+     * sportswear" SERPs. Compares the two technologies on look, fabric
+     * behaviour, durability, artwork constraints and MOQ, with a
+     * side-by-side table and a decision framework. */
+    slug: "dtf-vs-rhinestone-sportswear",
+    name: "DTF vs Rhinestone Transfers for Sportswear: How to Choose",
+    category: "Comparisons & Insights",
+    tagline:
+      "Rhinestones for sparkle and premium raised texture, DTF for unlimited color and photographic detail — the two technologies compared on sportswear fabrics, durability, artwork, MOQ and lead times.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */
