@@ -287,6 +287,37 @@ export default function AboutPage() {
               </a>
             </div>
           </div>
+
+          {/* Sister brands — same Yiwu operation, dofollow cross-links */}
+          <div className="mt-12 rounded-2xl border border-slate-200 bg-white p-8">
+            <h2 className="text-xl font-bold text-slate-900">
+              Our sister brands
+            </h2>
+            <p className="mt-2 text-sm text-slate-500">
+              The same Yiwu operation runs four sister brands across the
+              apparel and branding supply chain:
+            </p>
+            <ul className="mt-6 grid gap-5 sm:grid-cols-2">
+              {[
+                { href: "https://www.oemteamwears.com", name: "OEM Teamwears", blurb: "Custom team uniforms and sports teamwear — names, numbers, logos and team colors." },
+                { href: "https://oembagsfactory.com", name: "OEM Bags Factory", blurb: "Ready-made and custom-branded bags: canvas totes, shopping bags, backpacks and coolers." },
+                { href: "https://oemtshirts.com", name: "OMT-Shirts", blurb: "Blank and decorated apparel with screen printing, embroidery and DTF." },
+                { href: "https://sublimapparel.com", name: "SublimApparel", blurb: "Custom sublimation apparel and all-over printing garments." },
+              ].map((b) => (
+                <li key={b.href}>
+                  <a
+                    href={b.href}
+                    className="text-base font-bold text-blue-700 transition hover:underline"
+                  >
+                    {b.name} →
+                  </a>
+                  <span className="mt-1 block text-sm leading-relaxed text-slate-500">
+                    {b.blurb}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
     </div>
