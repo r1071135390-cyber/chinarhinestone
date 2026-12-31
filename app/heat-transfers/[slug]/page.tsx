@@ -19,7 +19,9 @@ import {
 } from "@/lib/v2";
 import {
   buildProductSchema,
+  buildFAQSchema,
 } from "@/lib/seo";
+import { getProductFaqs } from "@/lib/product-faqs";
 
 /* ── Infer the canonical material string for Product.material ──
  * Used by the Product JSON-LD. Falls back to a generic label for
@@ -115,11 +117,21 @@ export default async function TechnologyPage({
         : "Specialty Heat Transfers for Apparel",
   });
 
+  /* FAQ copy — family pages show 5 family FAQs; variant pages show the
+   * 3 shared sourcing questions plus their variant-specific ones. */
+  const faqs = getProductFaqs(tech.slug);
+
+  /* FAQPage schema — eligible for FAQ rich results (only emitted when
+   * the page actually displays the same questions and answers). */
+  const faqSchema = faqs ? buildFAQSchema(faqs) : null;
+
   return (
     <div className="bg-white">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema ? [productSchema, faqSchema] : productSchema),
+        }}
       />
       {/* Hero */}
       <section className="bg-slate-900 text-white">
@@ -265,6 +277,36 @@ export default async function TechnologyPage({
           </div>
         </div>
       </section>
+
+      {/* FAQ — buyer questions with production facts */}
+      {faqs && faqs.length > 0 && (
+        <section className="border-t border-slate-200 py-16 lg:py-20">
+          <div className="mx-auto max-w-7xl px-4 lg:px-8">
+            <div className="mb-8 max-w-2xl">
+              <h2 className="text-2xl font-black tracking-tight text-slate-900">
+                {tech.shortName} — Buyer FAQ
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                Ordering, application and durability questions we hear most
+                often from garment manufacturers sourcing this technology.
+              </p>
+            </div>
+            <div className="grid gap-4 lg:grid-cols-2">
+              {faqs.map((faq) => (
+                <div
+                  key={faq.q}
+                  className="rounded-xl border border-slate-200 bg-white p-6"
+                >
+                  <h3 className="text-sm font-bold text-slate-900">{faq.q}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                    {faq.a}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Internal linking: industries + applications + fabrics */}
       <section className="py-16 lg:py-20">
