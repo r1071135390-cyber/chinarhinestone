@@ -1700,6 +1700,109 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  /* ── Long-tail: iron-on vs hot-fix fixing methods ──────── */
+  "rhinestone-iron-on-vs-hot-fix": {
+    intro:
+      "Order iron-on rhinestone transfers for pre-aligned motifs pressed onto finished garments in one step; order hot-fix rolls when an automated setting machine fixes stones at volume. Iron-on covers SS6–SS20 with a heat press or household iron; hot-fix needs a professional applicator machine. The comparison table below settles the rest.",
+    sections: [
+      {
+        heading: "The Short Answer",
+        bullets: [
+          "Iron-on rhinestone transfers: glue-backed stones pre-spaced on a transfer film, pressed onto the garment from the front in a single press — the format for finished motifs, letters and logos",
+          "Hot-fix rhinestones: each stone carries its own pre-coated hot-melt adhesive dot; a professional setting machine heats each stone and fixes them one by one — the format for machine setting at volume",
+          "Iron-on suits SS6–SS20 motifs and applies with a heat press or household iron; hot-fix runs on automated applicator machines, with SS10 and SS16 the most common machine-setting sizes",
+          "Both fix through hot-melt adhesive and both clear the same 30–50 wash baseline under correct care",
+          "Most of our programs run iron-on; hot-fix is the choice when stones are set by machine at volume or placed individually",
+        ],
+      },
+      {
+        heading: "How Iron-On Fixing Works",
+        paragraphs: [
+          "An iron-on rhinestone transfer is a pre-built motif: every stone is glue-backed — a hot-melt adhesive layer on its flat back — and the stones are pre-spaced in the exact artwork layout on a transfer film. To apply, the film positions the motif on the garment and the whole design is pressed from the front in one pass: heat melts every adhesive layer at once, the film peels away, and the pre-aligned matrix stays bonded to the fabric. Uniform spacing, no stone loss in application and a fast production line are the direct results of that construction.",
+          "The glue-backed stones we run on iron-on transfers are sized SS6 (2.0 mm) to SS20 (4.6 mm). At home, a household iron at 165°C for 15 seconds under firm, even pressure — with a protective cloth between the iron and the transfer — produces a consumer-friendly result; a heat press gives more consistent results for production runs. Press baselines by fabric are 160°C for 15 seconds on cotton, 150°C for 12 seconds on polyester and 140°C for 10 seconds on nylon, always confirmed on a fabric swatch from the actual production roll before the full batch. Every order ships pre-cut with application instructions.",
+        ],
+        links: [
+          { label: "Iron-On Rhinestone Transfers", href: "/heat-transfers/rhinestone-iron-on" },
+          { label: "Rhinestone Sizes Chart (SS6–SS34)", href: "/resources/rhinestone-sizes-chart" },
+        ],
+      },
+      {
+        heading: "How Hot-Fix Fixing Works",
+        paragraphs: [
+          "Hot-fix rhinestones fix a different way: each individual stone carries a pre-coated hot-melt adhesive dot on its back, and the stones arrive pre-spaced on rolls built for automated hot-fix applicator machines. The setting machine heats each stone — the heat activates the adhesive dot on its back — and fixes the stone in place, one stone at a time. That is the point of the whole format: stones set by machine, at volume, with consistent spacing straight off the roll.",
+          "The equipment requirement is non-negotiable: hot-fix application needs a professional hot-fix applicator (setting machine), and household irons are not suitable for roll-format hot-fix production because their temperature and pressure control is not consistent enough. SS10 (2.7 mm) and SS16 (3.8 mm) are the most common sizes for machine setting. MOQ is 100–500 pieces depending on stone size and spacing density, and application guidance matched to your machine model and fabric ships with the order.",
+        ],
+        links: [
+          { label: "Hot-Fix Rhinestone Rolls", href: "/heat-transfers/rhinestone-hot-fix" },
+        ],
+      },
+      {
+        heading: "Fabric Suitability and Temperature Sensitivity",
+        paragraphs: [
+          "Both fixing methods bond through hot-melt adhesive, so the fabric's heat tolerance is the constraint in both cases. Iron-on concentrates the question into a single pass: the whole motif presses at once, so the garment takes the full press temperature in one go. The fabric baselines are 160°C on cotton, 150°C on polyester and 140°C on nylon — on temperature-sensitive fabrics such as nylon, the lowest window applies and a swatch test on the actual production fabric is required before the batch runs. Stretch placements add a size rule: large stones on tight stretch fabrics can pop off under repeated elongation, so keep stone size matched to the fabric (the [rhinestone sizes chart](/resources/rhinestone-sizes-chart) maps SS6 to SS34 against garment uses).",
+          "Hot-fix parameters are matched to the machine model and the fabric rather than to a single press cycle, and the application guidance shipped with your order covers both. Either way, the discipline is the same: confirm the spec on the real fabric during the 5–10 day sampling window before committing bulk production.",
+        ],
+      },
+      {
+        heading: "Wash Durability: One Baseline for Both",
+        paragraphs: [
+          "Fixing method does not change the durability baseline: under correct washing conditions — cold water, mild detergent, the garment turned inside out — rhinestone transfers hold a baseline of 30–50 washes, whichever way the stones were fixed. The main causes of stone loss sit on the care side, not the fixing side: bleach, high-heat tumble drying and dry cleaning. Care instructions are included with every order, and application parameters ship with every production run — most rhinestone failures trace back to under-temperature pressing or wrong care, not to the fixing method chosen.",
+        ],
+      },
+      {
+        heading: "Iron-On vs Hot-Fix: Side-by-Side",
+        table: {
+          caption: "Iron-on rhinestone transfers vs hot-fix rhinestones — fixing methods compared",
+          headers: ["Dimension", "Iron-On Transfer", "Hot-Fix"],
+          rows: [
+            ["Fixing principle", "Whole pre-spaced motif bonded to the garment in one front press", "Each stone's pre-coated hot-melt dot activated stone by stone by a setting machine"],
+            ["Backing / adhesive", "Transfer film carrying glue-backed stones (hot-melt adhesive on each stone's back)", "Pre-spaced roll on carrier film; hot-melt adhesive dot pre-coated behind every stone"],
+            ["Pressing method", "Heat press for production, or household iron at 165°C for 15 seconds under firm, even pressure", "Professional hot-fix applicator (setting machine); household irons not suitable for roll-format production"],
+            ["Suitable designs", "Pre-cut motifs, letters, numbers and logos in the artwork layout — SS6 (2.0 mm) to SS20 (4.6 mm)", "Machine-set stone-by-stone and roll production; SS10 (2.7 mm) and SS16 (3.8 mm) most common; SS30/SS34 accents where a pre-laid matrix is impractical"],
+            ["Fabric limits", "Fabric takes the full press in one pass — 160°C/15 s cotton, 150°C/12 s polyester, 140°C/10 s nylon", "Parameters matched to machine model and fabric; guidance provided with the order"],
+            ["Re-stoning / repair", "The motif is fixed as one unit — a damaged design is re-run from a fresh transfer of the same artwork", "Stone-by-stone workflow suits setting individual replacement stones with a hot-fix tool"],
+          ],
+        },
+      },
+      {
+        heading: "Which Fixing Method Should You Order?",
+        bullets: [
+          "Decorating finished garments with a fixed motif — chest logos, team numbers, lettering, fashion graphics — order [iron-on rhinestone transfers](/heat-transfers/rhinestone-iron-on); most programs run iron-on unless there is a specific reason not to",
+          "Setting stones by machine at volume, or buying pre-spaced roll stock for automated applicators — order [hot-fix rhinestone rolls](/heat-transfers/rhinestone-hot-fix)",
+          "Applying at home or on site with a household iron — iron-on only: 165°C for 15 seconds, firm even pressure, protective cloth; hot-fix rolls require a setting machine",
+          "Design leans on SS30 (6.3 mm) or SS34 (7.0 mm) accent stones — those sizes need the stronger, more even pressure of a professional heat press or hot-fix equipment; flag it when you send artwork",
+          "Testing a new program — both formats run MOQ 100–500 pieces with 5–10 day sampling and 10–25 day bulk production; send artwork and we reply within 24 hours via [request a quote](/get-a-quote)",
+        ],
+        links: [
+          { label: "Heat Transfer Application Guide", href: "/resources/heat-transfer-application-guide" },
+          { label: "Rhinestone Heat Transfers Family", href: "/heat-transfers/rhinestone-heat-transfers" },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Can I apply iron-on rhinestone transfers with a household iron?",
+        a: "Yes. Iron-on transfers use glue-backed stones sized SS6–SS20 and apply at home with a household iron at 165°C for 15 seconds under firm, even pressure — place a protective cloth between the iron and the transfer. For production runs, a heat press gives more consistent results.",
+      },
+      {
+        q: "What equipment does hot-fix rhinestone application require?",
+        a: "A professional hot-fix applicator (setting machine) that heats each stone and activates its pre-coated hot-melt adhesive. Household irons are not suitable for roll-format hot-fix production because temperature and pressure control are not consistent enough. Application guidance matched to your machine model and fabric is provided with every order.",
+      },
+      {
+        q: "Which stone sizes work with each fixing method?",
+        a: "Iron-on application suits SS6 (2.0 mm) up to SS20 (4.6 mm). Larger stones — SS30 (6.3 mm) and SS34 (7.0 mm) — carry more weight and need the stronger, more even pressure of a professional heat press or hot-fix equipment. For machine setting on hot-fix rolls, SS10 (2.7 mm) and SS16 (3.8 mm) are the most common sizes.",
+      },
+      {
+        q: "Do iron-on and hot-fix rhinestones wash differently?",
+        a: "No — both clear the same 30–50 wash baseline under correct care: cold water, mild detergent, garment turned inside out. Avoid bleach, high-heat tumble drying and dry cleaning, which are the main causes of stone loss regardless of fixing method. Care instructions ship with every order.",
+      },
+      {
+        q: "What are the MOQ and lead times for each fixing method?",
+        a: "Both formats run MOQ 100–500 pieces — for iron-on it depends on the design; for hot-fix rolls it depends on stone size and spacing density. Sampling takes 5–10 days after artwork approval and bulk production 10–25 days depending on quantity. Send your inquiry and we confirm MOQ and schedule within 24 hours.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -2045,7 +2148,9 @@ export default async function ResourcePage({
                     ? "2026-12-28"
                     : resource.slug === "dtf-vs-rhinestone-sportswear"
                       ? "2026-12-30"
-                      : "2026-09-23",
+                      : resource.slug === "rhinestone-iron-on-vs-hot-fix"
+                        ? "2027-01-01"
+                        : "2026-09-23",
     dateModified:
       resource.slug === "custom-rhinestone-transfer-pricing-guide"
         ? "2026-12-24"
@@ -2065,7 +2170,9 @@ export default async function ResourcePage({
                     ? "2026-12-28"
                     : resource.slug === "dtf-vs-rhinestone-sportswear"
                       ? "2026-12-30"
-                      : "2026-09-23",
+                      : resource.slug === "rhinestone-iron-on-vs-hot-fix"
+                        ? "2027-01-01"
+                        : "2026-09-23",
   });
 
   const breadcrumbSchema = {
