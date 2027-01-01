@@ -1203,6 +1203,19 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Rhinestones for sparkle and premium raised texture, DTF for unlimited color and photographic detail — the two technologies compared on sportswear fabrics, durability, artwork, MOQ and lead times.",
   },
+  {
+    /* Long-tail: the fixing-method head-to-head rhinestone buyers type when
+     * the brief says "iron-on" and the quote says "hot-fix". Owns the
+     * "iron-on vs hot-fix rhinestone" SERP. Compares the two fixing
+     * methods on principle, adhesive, application equipment, design
+     * types, fabric limits and repair, funnels into the iron-on and
+     * hot-fix variant product pages. */
+    slug: "rhinestone-iron-on-vs-hot-fix",
+    name: "Rhinestone Iron-On vs Hot-Fix",
+    category: "Comparisons & Insights",
+    tagline:
+      "Transfer-film motifs pressed from the front, or hot-melt dots set stone by machine — how each fixing method works and which one to order.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */
