@@ -1803,6 +1803,113 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  /* ── Long-tail: pre-order supplier QC checklist ─────────── */
+  "rhinestone-supplier-audit-checklist": {
+    intro:
+      "Auditing a rhinestone transfer supplier before the first bulk order comes down to five checks: stone quality and grading, template alignment, application testing on your actual fabric, wash durability evidence and process transparency. A supplier who passes all five ships consistent motifs order after order; one who skips a check leaves you re-pressing or re-running production. This checklist walks the five checks in the order we recommend running them — the same sequence we run on our own production floor.",
+    sections: [
+      {
+        heading: "Check 01 — Stone Quality and Grading",
+        paragraphs: [
+          "Start with the stones themselves, because every downstream failure inherits from them. Ask the supplier to state their grading tiers in writing — what they call A-grade, what they call B-grade — and what changes between the tiers: glass clarity, facet cut, foil-back consistency and color match across a production lot. A supplier who can only answer in marketing words has not defined their own quality, which means they cannot hold it.",
+          "Size is the second concrete check. Rhinestone sizes follow the SS scale, and each SS number maps to an exact physical dimension — SS6 (2.0 mm) through SS34 (7.0 mm) covers most garment applications, with SS10 (2.7 mm) and SS16 (3.8 mm) the workhorse sizes for machine setting. Request the supplier's size chart with millimeter values and spot-check a received sample against it with a caliper; stones running small or off-spec break both the design's density and the spacing on the transfer film.",
+          "For multi-color designs, ask how stone colors are tracked per design. Multi-color rhinestone layouts can run up to 32 colors per design from a stone library, and the audit question is whether the supplier keeps per-color inventory keyed to your artwork — so the lot you reorder six months later pulls the same stone colors, not whatever is in stock that week.",
+        ],
+        links: [
+          { label: "Rhinestone Sizes Chart (SS6–SS34)", href: "/resources/rhinestone-sizes-chart" },
+          { label: "Rhinestone Heat Transfers Family", href: "/heat-transfers/rhinestone-heat-transfers" },
+        ],
+      },
+      {
+        heading: "Check 02 — Template Alignment and Transfer Film",
+        paragraphs: [
+          "An iron-on rhinestone transfer is a pre-built motif: glue-backed stones pre-spaced in the exact artwork layout on a transfer film, pressed onto the garment from the front in a single pass. The construction is what makes pre-spacing an audit item — the film layout is the design, and any spacing error ships to every garment in the batch.",
+          "Ask for a photo of a sample motif still on its film, taken flat and in focus. Check three things: stones sit exactly where the artwork places them, spacing is uniform across the motif (no clusters, no gaps), and every stone shows full adhesive coverage on its flat back — partially coated backs are the classic cause of stones that survive pressing but lift after a few washes. On multi-color motifs, check the registration between color groups: each color's stones pre-spaced relative to the others, not simply scattered onto one film.",
+        ],
+        links: [
+          { label: "Iron-On Rhinestone Transfers", href: "/heat-transfers/rhinestone-iron-on" },
+        ],
+      },
+      {
+        heading: "Check 03 — Application Testing on Your Actual Fabric",
+        paragraphs: [
+          "Application parameters are where audits catch real problems, because the press settings that work on the supplier's test fabric may not work on yours. Standard press baselines by fabric are 160°C for 15 seconds on cotton, 150°C for 12 seconds on polyester and 140°C for 10 seconds on nylon — and the audit question is not whether the supplier knows these numbers, but whether they will confirm them on a swatch cut from your actual production roll before the batch runs. Fabric finishes, dyes and constructions vary by supplier and dye lot; a parameter confirmed on the real fabric is the only one worth committing to.",
+          "Under-temperature pressing is the single most common cause of rhinestone transfer failure — the adhesive melts enough to look bonded but never fully wets the fabric, and stones lift in the first washes. A supplier who insists on the swatch test and ships written, fabric-specific application instructions with every order is doing the check that prevents it. Over-temperature pressing is the mirror risk on nylon and coated shells, where the fabric itself takes damage.",
+        ],
+        links: [
+          { label: "Heat Press Temperature & Time Chart", href: "/resources/heat-press-temperature-chart" },
+          { label: "Heat Transfer Application Guide", href: "/resources/heat-transfer-application-guide" },
+        ],
+      },
+      {
+        heading: "Check 04 — Wash Durability Evidence",
+        paragraphs: [
+          "Durability claims need a method behind them. Under correct washing conditions — cold water, mild detergent, the garment turned inside out — properly applied rhinestone transfers hold a baseline of 30–50 washes. Ask any prospective supplier two questions: what wash-test protocol their baseline comes from, and what they count as a failure. The answers separate factories that test from factories that quote.",
+          "The care side of the checklist matters as much as the technical side, because most stone loss traces back to care, not application: bleach attacks the adhesive and the foil back, high-heat tumble drying softens the hot-melt bond, and dry cleaning solvents do both. A supplier who ships printed care instructions with the order — and offers them in your garment's language for relabeling — has thought about the failure modes that happen after the sale.",
+        ],
+        links: [
+          { label: "Heat Transfer Durability", href: "/resources/heat-transfer-durability" },
+        ],
+      },
+      {
+        heading: "Check 05 — Process Transparency: Sampling, MOQ and QC Stages",
+        paragraphs: [
+          "The last check covers how the supplier runs production, because consistent output is a process property, not a sample property. The four stages to look for are explicit: artwork review before anything is made, sample inspection before bulk, inspection during production, and final QC before shipment. Ask which stages are documented and what happens when a stage fails — a supplier with an answer has a process; a supplier without one has a series of fortunate events.",
+          "The commercial parameters confirm the process is real: sampling in 5–10 days from artwork approval, MOQ 100–500 pieces depending on stone size and spacing density, bulk production in 10–25 days depending on quantity, and a written reply within 24 hours. Orders that ship pre-cut with application instructions matched to your press setup are the visible end of that process. The full sourcing evaluation — certifications, communication cadence, shipping — sits in the [sourcing from China guide](/resources/sourcing-custom-heat-transfers-from-china).",
+        ],
+        links: [
+          { label: "Sourcing Custom Heat Transfers from China", href: "/resources/sourcing-custom-heat-transfers-from-china" },
+        ],
+      },
+      {
+        heading: "The Pre-Order Checklist Table",
+        table: {
+          caption: "Rhinestone supplier pre-order audit — five checks, what to request and pass criteria",
+          headers: ["Check", "What to Request", "Pass Criteria"],
+          rows: [
+            ["Stone quality", "Written grading tiers and a size chart with mm values", "Grades defined concretely; SS sizes match physical dimensions; per-color tracking for multi-color designs"],
+            ["Template alignment", "Flat, in-focus photo of a sample motif on film", "Stones match artwork placement; uniform spacing; full adhesive coverage; correct color registration"],
+            ["Application test", "Swatch press on your actual production fabric", "Fabric-specific parameters confirmed (160°C/15 s cotton, 150°C/12 s polyester, 140°C/10 s nylon); clean peel; no stone loss"],
+            ["Wash durability", "Wash-test protocol and failure criteria", "30–50 wash baseline under correct care; care instructions shipped with the order"],
+            ["Process", "Written QC stages and commercial timeline", "Artwork review → sample → production → final QC; 5–10 day sampling; 10–25 day bulk; reply within 24 hours"],
+          ],
+        },
+      },
+      {
+        heading: "Red Flags That End an Audit Early",
+        bullets: [
+          "No physical sample before bulk — a supplier confident in their process produces samples in 5–10 days; a supplier without one produces surprises in bulk",
+          "Refuses a swatch test on your actual fabric — application parameters quoted only in general terms fail on real dye lots and finishes",
+          "No written application parameters or care instructions — the most common failure causes are exactly the ones this paperwork prevents",
+          "Grading described only in marketing language — 'premium quality' is not a specification; tier definitions and mm values are",
+          "MOQ and lead time left unconfirmed until after artwork approval — both numbers should arrive in the first written reply",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What should I check before ordering rhinestone transfers?",
+        a: "Five checks: stone quality and written grading tiers, template alignment on the transfer film, application testing on your actual fabric, wash durability evidence with a stated protocol, and documented QC stages from artwork review to final inspection.",
+      },
+      {
+        q: "How do I verify rhinestone quality before bulk production?",
+        a: "Request a sample motif on film and check stone placement against the artwork, spacing uniformity and full adhesive coverage on every stone back. Verify sizes against an SS chart with millimeter values — SS6 (2.0 mm) to SS34 (7.0 mm) — using a caliper spot check.",
+      },
+      {
+        q: "What wash durability should rhinestone transfers have?",
+        a: "A properly applied transfer holds 30–50 washes under correct care: cold water, mild detergent, garment inside out. Avoid bleach, high-heat tumble drying and dry cleaning — they cause most stone loss regardless of application quality.",
+      },
+      {
+        q: "How long do rhinestone transfer sampling and bulk take?",
+        a: "Sampling takes 5–10 days from artwork approval with MOQ 100–500 pieces depending on design; bulk production runs 10–25 days depending on quantity. Both numbers should be confirmed in the supplier's first written reply.",
+      },
+      {
+        q: "What is the most common rhinestone transfer failure?",
+        a: "Under-temperature pressing — the adhesive melts enough to look bonded but never fully wets the fabric, so stones lift in the first washes. Confirm parameters on a swatch from your actual production roll before the batch runs.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -2150,7 +2257,9 @@ export default async function ResourcePage({
                       ? "2026-12-30"
                       : resource.slug === "rhinestone-iron-on-vs-hot-fix"
                         ? "2027-01-01"
-                        : "2026-09-23",
+                        : resource.slug === "rhinestone-supplier-audit-checklist"
+                          ? "2027-01-02"
+                          : "2026-09-23",
     dateModified:
       resource.slug === "custom-rhinestone-transfer-pricing-guide"
         ? "2026-12-24"
@@ -2172,7 +2281,9 @@ export default async function ResourcePage({
                       ? "2026-12-30"
                       : resource.slug === "rhinestone-iron-on-vs-hot-fix"
                         ? "2027-01-01"
-                        : "2026-09-23",
+                        : resource.slug === "rhinestone-supplier-audit-checklist"
+                          ? "2027-01-02"
+                          : "2026-09-23",
   });
 
   const breadcrumbSchema = {
