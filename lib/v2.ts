@@ -1229,6 +1229,20 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Five pre-order checks — stone quality, template alignment, application testing, wash durability and process transparency — before committing bulk production.",
   },
+  {
+    /* Long-tail: the after-sales question buyers type when a shipped batch
+     * starts losing stones — garment manufacturers, costume makers and
+     * printing workshops. Owns the "rhinestone transfer stones falling
+     * off" and "how to fix rhinestone transfer" SERPs. Diagnoses the
+     * three root causes (under-temperature pressing, adhesive coverage,
+     * care damage), gives repair workflows per cause, and ties the
+     * prevention side back to the application guide and audit checklist. */
+    slug: "fix-rhinestone-transfers-falling-stones-repair",
+    name: "How to Fix Rhinestone Transfers: Stones Falling Off Repair Guide",
+    category: "Guides",
+    tagline:
+      "Why rhinestone transfers lose stones — under-temperature pressing, adhesive coverage and care damage — and how to repair, re-press and prevent each cause.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */
