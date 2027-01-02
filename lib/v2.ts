@@ -1216,6 +1216,19 @@ export const RESOURCES: Resource[] = [
     tagline:
       "Transfer-film motifs pressed from the front, or hot-melt dots set stone by machine — how each fixing method works and which one to order.",
   },
+  {
+    /* Long-tail: the pre-order evaluation question buyers type when
+     * a new rhinestone program is about to commit bulk production.
+     * Owns the "rhinestone supplier audit" and "rhinestone quality
+     * check" SERPs. Runs five checks — stone grading, template
+     * alignment, application testing, wash durability and process
+     * transparency — with a checklist table and red-flag list. */
+    slug: "rhinestone-supplier-audit-checklist",
+    name: "How to Audit a Rhinestone Supplier: Pre-Order QC Checklist",
+    category: "Guides",
+    tagline:
+      "Five pre-order checks — stone quality, template alignment, application testing, wash durability and process transparency — before committing bulk production.",
+  },
 ];
 
 /* ── Transfer Selector mapping (Homepage Section 04) ─────── */
