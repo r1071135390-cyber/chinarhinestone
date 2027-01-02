@@ -26,7 +26,7 @@ AI-readable references for the group:
 - [OEM Bags Factory](https://oembagsfactory.com/llms.txt)
 - [OMT-Shirts](https://oemtshirts.com/llms.txt) — generated automatically from the site's published pages.
 - [ChinaRhinestone](https://chinarhinestone.com/llms.txt) — this file.
-- SublimApparel does not publish an llms.txt file; see https://sublimapparel.com/ .
+- [SublimApparel](https://sublimapparel.com/llms.txt) — published; covers sublimation products, techniques and guides.
 
 ## Heat Transfer Technologies
 
