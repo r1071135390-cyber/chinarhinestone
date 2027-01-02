@@ -1910,6 +1910,88 @@ const ARTICLES: Record<string, Article> = {
       },
     ],
   },
+
+  "fix-rhinestone-transfers-falling-stones-repair": {
+    intro:
+      "Stones falling off a rhinestone transfer almost always trace to one of three causes: under-temperature pressing, incomplete adhesive coverage on individual stones, or care damage after the garment ships. The fix depends on the cause — re-pressing solves most under-temperature failures, replacing individual stones handles spotty coverage, and care-related loss is stopped by changing the wash routine, not the press. This guide walks through diagnosing each cause, the repair workflow that matches it, and the prevention settings that stop it recurring on the next batch.",
+    sections: [
+      {
+        heading: "Diagnose First: Why the Stones Are Lifting",
+        paragraphs: [
+          "Repair starts with diagnosis, because the three failure causes need different fixes and misreading the cause wastes the repair. Run these checks on a representative garment before touching a heat press:",
+          "Under-temperature pressing is the most common root cause. The adhesive melted enough to look bonded when it left the press but never fully wet the fabric, so stones lift progressively through the first washes — typically a scatter of stones across the whole motif rather than one zone. Test it: press one loose stone's position back at the correct setting for your fabric and check whether it re-bonds cleanly. If re-pressing holds, the original press run was the problem.",
+          "Adhesive coverage failure shows as individual stones detaching while neighbours stay solid — stones whose backs were only partially coated at production. Re-pressing will not fix these; the bond simply is not there to re-activate. Care damage shows as lifting concentrated where the garment takes abuse — high-heat tumble drying, bleach contact, dry cleaning or ironing the motif face — and it recurs until the routine changes.",
+        ],
+        links: [
+          { label: "Heat Press Temperature & Time Chart", href: "/resources/heat-press-temperature-chart" },
+        ],
+      },
+      {
+        heading: "Repair 01 — Re-Press the Motif (Under-Temperature Failures)",
+        paragraphs: [
+          "When diagnosis points to a press run that never reached full bond, re-pressing is the complete fix and it takes minutes per garment. Use the fabric-specific baseline: 160°C for 15 seconds on cotton, 150°C for 12 seconds on polyester and 140°C for 10 seconds on nylon — medium-firm pressure, pressing from the front of the motif with the garment flat. If a re-press at these settings does not re-bond a loose stone, the problem is not temperature and you are in Repair 02 territory.",
+          "Two execution details decide whether the re-press holds. First, cover the motif with a silicone sheet or pressing cloth so the heat plate does not mark stones or fabric around them. Second, let each garment cool flat before handling — bending a hot motif stresses the just-melted bond line. Re-pressed garments should return to the 30–50 wash baseline under correct care; if they do not, the transfer itself is under-spec'd and the conversation belongs with the supplier, not the press.",
+        ],
+        links: [
+          { label: "Heat Transfer Application Guide", href: "/resources/heat-transfer-application-guide" },
+        ],
+      },
+      {
+        heading: "Repair 02 — Replace Individual Stones (Coverage Failures)",
+        paragraphs: [
+          "Spotty loss — individual stones gone while the rest of the motif holds — needs stone replacement, not re-pressing. Match the replacement stone to the original on the SS size scale (SS6 at 2.0 mm through SS34 at 7.0 mm) and, for colored designs, from the same stone color family the design was produced from; a near-match size reads as a visible defect at arm's length.",
+          "The replacement method mirrors how the motif was originally built. For transfer-film (iron-on) motifs, place the stone glue-back down in the empty position, cover, and press at the fabric baseline for the standard dwell time. For hot-fix designs, a hot-fix applicator or re-press with the stone positioned correctly sets the heat-activated pre-coating. Replacement stones should be requested from the original supplier with the design reference — stones from a different lot or grade can differ in cut, foil back and color under light, and the difference shows on the finished garment.",
+        ],
+        links: [
+          { label: "Iron-On Rhinestone Transfers", href: "/heat-transfers/rhinestone-iron-on" },
+          { label: "Rhinestone Sizes Chart (SS6–SS34)", href: "/resources/rhinestone-sizes-chart" },
+        ],
+      },
+      {
+        heading: "Repair 03 — Stop Care-Related Loss at the Wash Routine",
+        paragraphs: [
+          "When the diagnosis is care damage, no press repair holds until the routine changes. Most stone loss after a correct application traces to care, not application: bleach attacks both the adhesive and the stone's foil back, high-heat tumble drying softens the hot-melt bond, and dry-cleaning solvents do both. Repair the current garment by re-pressing the lifted stones, then fix the routine that removed them.",
+          "The care baseline that preserves the 30–50 wash bond life is short: wash cold with mild detergent, garment turned inside out, and skip bleach, high-heat drying and dry cleaning. If the garments are relabeled for a brand program, print these instructions into the care label at the source — a repair you repeat every wash cycle is a spec problem, not a maintenance task. The wash-test pass criteria behind these numbers are documented in our durability guide.",
+        ],
+        links: [
+          { label: "Heat Transfer Durability", href: "/resources/heat-transfer-durability" },
+        ],
+      },
+      {
+        heading: "When to Repair and When to Re-Run",
+        paragraphs: [
+          "Repair is the right call when loss is limited — a scatter of stones on part of a batch, or single-stone gaps from coverage. It stops being the right call when the failure is systematic: every garment in the batch losing the same stones, loss accelerating after re-press, or a motif whose density has visibly thinned. A systematic failure means the transfer was produced or pressed outside spec, and re-running the batch with corrected parameters beats patching garments that will keep failing.",
+          "The prevention side is cheaper than either path. Confirm application parameters on a swatch from your actual production roll before the batch runs; check sample motifs on film for full adhesive coverage on every stone back; and ship written care instructions with the order. Our supplier audit checklist turns those three checks into a pre-order routine — five checks that separate factories that hold a wash baseline from those that quote one.",
+        ],
+        links: [
+          { label: "Rhinestone Supplier Audit Checklist", href: "/resources/rhinestone-supplier-audit-checklist" },
+          { label: "Iron-On vs Hot-Fix: Choosing the Fixing Method", href: "/resources/rhinestone-iron-on-vs-hot-fix" },
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Why are the stones falling off my rhinestone transfer?",
+        a: "Three causes cover most cases: under-temperature pressing (adhesive never fully wet the fabric), incomplete adhesive coverage on individual stones, or care damage — bleach, high-heat drying or dry cleaning. Diagnose before repairing; each cause needs a different fix.",
+      },
+      {
+        q: "How do I re-attach rhinestones that have fallen off?",
+        a: "Place a matching SS-size stone glue-back down in the empty position, cover with a pressing cloth, and press at the fabric baseline — 160°C/15 s cotton, 150°C/12 s polyester, 140°C/10 s nylon. Let the garment cool flat before handling.",
+      },
+      {
+        q: "Can I re-press a rhinestone transfer to fix lifting stones?",
+        a: "Yes, when the cause is under-temperature pressing: re-pressing at the correct fabric-specific setting re-activates the adhesive and restores the bond. If a re-press does not hold, the stone's adhesive coverage was incomplete and it needs replacement instead.",
+      },
+      {
+        q: "How do I stop rhinestone transfer stones from falling off again?",
+        a: "Fix the routine: wash cold with mild detergent, inside out, and avoid bleach, high-heat tumble drying and dry cleaning — these cause most stone loss after a correct application. For recurring loss across a batch, the press run or transfer itself is out of spec.",
+      },
+      {
+        q: "When should a rhinestone batch be re-run instead of repaired?",
+        a: "When failure is systematic — every garment losing the same stones, loss continuing after re-press, or visible density thinning. Patching out-of-spec batches repeats forever; re-running with corrected press parameters and verified adhesive coverage ends it.",
+      },
+    ],
+  },
 };
 
 export function generateStaticParams() {
@@ -2259,7 +2341,9 @@ export default async function ResourcePage({
                         ? "2027-01-01"
                         : resource.slug === "rhinestone-supplier-audit-checklist"
                           ? "2027-01-02"
-                          : "2026-09-23",
+                          : resource.slug === "fix-rhinestone-transfers-falling-stones-repair"
+                            ? "2027-01-02"
+                            : "2026-09-23",
     dateModified:
       resource.slug === "custom-rhinestone-transfer-pricing-guide"
         ? "2026-12-24"
@@ -2283,7 +2367,9 @@ export default async function ResourcePage({
                         ? "2027-01-01"
                         : resource.slug === "rhinestone-supplier-audit-checklist"
                           ? "2027-01-02"
-                          : "2026-09-23",
+                          : resource.slug === "fix-rhinestone-transfers-falling-stones-repair"
+                            ? "2027-01-02"
+                            : "2026-09-23",
   });
 
   const breadcrumbSchema = {
