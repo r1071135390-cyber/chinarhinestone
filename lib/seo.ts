@@ -283,7 +283,7 @@ export function buildProductSchema(input: {
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",
       availabilityStarts: "2020-01-01",
-      priceValidUntil: "2026-12-31",
+      priceValidUntil: `${new Date().getFullYear()}-12-31`,
       itemCondition: "https://schema.org/NewCondition",
       seller: { "@id": `${SITE_URL}#organization` },
       priceSpecification: {
